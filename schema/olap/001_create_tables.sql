@@ -10,7 +10,7 @@ CREATE TABLE IF NOT EXISTS raw.pg1_transactions
     external_id String,
     type String,
     client_code String,
-    client_name String,
+    client_name Nullable(String),
     amount Decimal(20, 8),
     fee Decimal(20, 8),
     currency String,
@@ -53,14 +53,14 @@ CREATE TABLE IF NOT EXISTS raw.swap_events
 (
     swap_id String,
     client_id String,
-    client_name String,
+    client_name Nullable(String),
     direction String,
     from_currency String,
     from_network Nullable(String),
     to_currency String,
     to_network Nullable(String),
     from_amount Decimal(20, 8),
-    to_amount Decimal(20, 8),
+    to_amount Nullable(Decimal(20, 8)),
     exchange_rate Decimal(20, 8),
     platform_fee Decimal(20, 8),
     platform_fee_currency String,
@@ -90,7 +90,7 @@ CREATE TABLE IF NOT EXISTS raw.qris_payments
     net_amount_idr Decimal(20, 8),
     status String,
     failure_reason Nullable(String),
-    qris_reference String,
+    qris_reference Nullable(String),
     initiated_at DateTime64(3, 'UTC'),
     completed_at Nullable(DateTime64(3, 'UTC')),
 
@@ -102,7 +102,10 @@ ORDER BY (initiated_at, payment_id);
 
 CREATE TABLE IF NOT EXISTS raw.custody_transactions
 (
-    transaction_id String,
+    custody_transaction_id String,
+    event_time DateTime64(3, 'UTC'),
+    event_type String,
+    tenant_id String,
     external_tx_id String,
     status String,
     sub_status Nullable(String),
@@ -125,21 +128,21 @@ CREATE TABLE IF NOT EXISTS raw.custody_transactions
     amount_usd Decimal(20, 8),
     network_fee Decimal(20, 8),
     service_fee Decimal(20, 8),
-    gas_price Decimal(20, 8),
+    gas_price Nullable(Decimal(20, 8)),
     fee_currency String,
     created_at DateTime64(3, 'UTC'),
-    last_updated DateTime64(3, 'UTC'),
-    num_confirmations Int32,
-    block_height Nullable(String),
-    block_hash Nullable(String),
+    updated_at DateTime64(3, 'UTC'),
+    confirmations Int32,
     customer_ref_id Nullable(String),
     client_type String,
-
+    source Nullable(String),
+    destination Nullable(String),
+    block Nullable(String),
     raw_payload String,
     ingested_at DateTime64(3, 'UTC')
 )
 ENGINE = MergeTree
-ORDER BY (created_at, transaction_id);
+ORDER BY (created_at, custody_transaction_id);
 
 -- metadata
 CREATE TABLE IF NOT EXISTS metadata.pipeline_checkpoints
@@ -209,7 +212,7 @@ CREATE TABLE IF NOT EXISTS base.swaps
     to_currency String,
     to_network Nullable(String),
     from_amount Decimal(18,8),
-    to_amount Decimal(18,2),
+    to_amount Nullable(Decimal(18,2)),
     exchange_rate Decimal(18,6),
     platform_fee Decimal(18,8),
     platform_fee_currency String,

@@ -1,7 +1,7 @@
 import json
 
 from db import get_connection, insert_record
-from parsers import pg1, pg2, qris, swap
+from parsers import pg1, pg2, qris, swap, custody
 
 SOURCES = [
     {
@@ -28,6 +28,12 @@ SOURCES = [
         "parser": swap.parse,
         "conflict_columns": ["swap_id"],
     },
+    {
+        "file": "data/custody1_webhooks.json",
+        "table": "custody_transactions",
+        "parser": custody.parse,
+        "conflict_columns": ["custody_transaction_id", "event_time"],
+    }
 ]
 
 
@@ -58,7 +64,8 @@ def load_source(
     print(f"{table_name}\n"
           f"Processed: {len(records)}\n"
           f"Inserted: {inserted}\n"
-          f"Skipped: {len(records) - inserted}")
+          f"Skipped: {len(records) - inserted}\n"
+          "------------------------------------------------------")
 
 def main():
 

@@ -1,0 +1,3266 @@
+[
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1781688606000,
+    "data": {
+      "id": "c93c33a1-8c25-467b-9443-16160c512c0f",
+      "externalTxId": "VP-47A943B5",
+      "status": "BROADCASTING",
+      "subStatus": "",
+      "txHash": null,
+      "operation": "TRANSFER",
+      "note": "deposit for PT Emas Digital",
+      "assetId": "USDC_ERC20",
+      "assetType": "ERC20",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0xb04257f30cd882e2eff4fdc0d70c6370cb44b666"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_33",
+        "name": "PT Emas Digital",
+        "address": "0xbcaac0b9b71f9bd8aad112b531455977c3ef2607"
+      },
+      "sourceAddress": "",
+      "destinationAddress": "",
+      "amountInfo": {
+        "amount": "18438.681831",
+        "requestedAmount": "18438.681831",
+        "netAmount": "18434.250757",
+        "amountUSD": "18272.31"
+      },
+      "feeInfo": {
+        "networkFee": "4.43107421",
+        "serviceFee": "0",
+        "gasPrice": "33.92"
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1781688556057,
+      "lastUpdated": 1781688606000,
+      "numOfConfirmations": 0,
+      "blockInfo": {
+        "blockHeight": "28981197",
+        "blockHash": null
+      },
+      "customerRefId": "client_003",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1781368967000,
+    "data": {
+      "id": "92ab0a95-4b10-462b-bd87-c5272b6ac2c9",
+      "externalTxId": "VP-7AEF57F3",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0x5a7e028d29d4c303ad8ce9e30a4289b3fc8b2d3d70d6c5d7e44272d2402be6fd",
+      "operation": "TRANSFER",
+      "note": "withdrawal for Toko Wijaya",
+      "assetId": "USDT_ERC20",
+      "assetType": "ERC20",
+      "source": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_08",
+        "name": "Toko Wijaya",
+        "address": "0xafd6c1506bcef2d2547b457cb64c75363faf4dcb"
+      },
+      "destination": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0x195a04b6d167b7876ffa0ec986eb0bf3fff7a732"
+      },
+      "sourceAddress": "0xafd6c1506bcef2d2547b457cb64c75363faf4dcb",
+      "destinationAddress": "0x195a04b6d167b7876ffa0ec986eb0bf3fff7a732",
+      "amountInfo": {
+        "amount": "29448.331507",
+        "requestedAmount": "29448.331507",
+        "netAmount": "29447.617809",
+        "amountUSD": "29794.01"
+      },
+      "feeInfo": {
+        "networkFee": "0.71369801",
+        "serviceFee": "0",
+        "gasPrice": "11.18"
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1781368959494,
+      "lastUpdated": 1781368967000,
+      "numOfConfirmations": 14,
+      "blockInfo": {
+        "blockHeight": "14171046",
+        "blockHash": "0xf84c84a2dfc052da9fcb7a98dcbadfe9404b7512024ffb2bae3ee3d423e6ba19"
+      },
+      "customerRefId": "client_004",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1781317080000,
+    "data": {
+      "id": "d9ba13d0-340d-445c-bdb0-3b92680c1f0d",
+      "externalTxId": "VP-0438981A",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0x434f5c81f7991123e11ba84dfa0975c682989ac5cd6a5aadd99d6ceff8fe4b3a",
+      "operation": "TRANSFER",
+      "note": "deposit for PT Maju Bersama",
+      "assetId": "BTC",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0x1c35c863f749e21b55e3126aec497c7effce6a21"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_14",
+        "name": "PT Maju Bersama",
+        "address": "0x51f4fc322361260f0f95b9660959dbaa405efac2"
+      },
+      "sourceAddress": "0x1c35c863f749e21b55e3126aec497c7effce6a21",
+      "destinationAddress": "0x51f4fc322361260f0f95b9660959dbaa405efac2",
+      "amountInfo": {
+        "amount": "1.272838",
+        "requestedAmount": "1.272838",
+        "netAmount": "1.272366",
+        "amountUSD": "85280.15"
+      },
+      "feeInfo": {
+        "networkFee": "0.0004722",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "BTC",
+      "createdAt": 1781317061009,
+      "lastUpdated": 1781317080000,
+      "numOfConfirmations": 13,
+      "blockInfo": {
+        "blockHeight": "28949106",
+        "blockHash": "0x67f5146111e3f9a08f85cf349888ec7479b4bbdf797ace2c47f016c5644cefcc"
+      },
+      "customerRefId": "client_001",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1782824764000,
+    "data": {
+      "id": "2bee9a0c-834a-4d9f-9ae4-d82bf015b463",
+      "externalTxId": "VP-1CB6AC7B",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0x395f1030787207e204d3ba043acbb11863fe098fcbcafd5189b7100d99a526b7",
+      "operation": "TRANSFER",
+      "note": "deposit for CV Sukses Makmur",
+      "assetId": "BTC",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0xd67535b354b7295bed4ad42668c89662f72d18f7"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_27",
+        "name": "CV Sukses Makmur",
+        "address": "0xb842aec2a2f19347c55d4884ddbc71df2d953412"
+      },
+      "sourceAddress": "0xd67535b354b7295bed4ad42668c89662f72d18f7",
+      "destinationAddress": "0xb842aec2a2f19347c55d4884ddbc71df2d953412",
+      "amountInfo": {
+        "amount": "1.02769",
+        "requestedAmount": "1.02769",
+        "netAmount": "1.027263",
+        "amountUSD": "68855.23"
+      },
+      "feeInfo": {
+        "networkFee": "0.00042666",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "BTC",
+      "createdAt": 1782824724552,
+      "lastUpdated": 1782824764000,
+      "numOfConfirmations": 9,
+      "blockInfo": {
+        "blockHeight": "54427865",
+        "blockHash": "0x93ef53a7eca187742f238000499173c7cd1eda0b81efd1003cc577ee8967c374"
+      },
+      "customerRefId": "client_002",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1780354334000,
+    "data": {
+      "id": "cc7b5a68-56f4-4e65-887c-8915c5a6ec85",
+      "externalTxId": "VP-6BCEBABC",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0x30ecb6af24f1883566248f87854d913ab7e6e38ffb634317d7e6788443c7abc6",
+      "operation": "TRANSFER",
+      "note": "withdrawal for CV Sukses Makmur",
+      "assetId": "BTC",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_27",
+        "name": "CV Sukses Makmur",
+        "address": "0x07c5d4bff4b4cf13c60c812826d681028a840b75"
+      },
+      "destination": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0x373d95c75270de5aea945e1ca27b48436d740603"
+      },
+      "sourceAddress": "0x07c5d4bff4b4cf13c60c812826d681028a840b75",
+      "destinationAddress": "0x373d95c75270de5aea945e1ca27b48436d740603",
+      "amountInfo": {
+        "amount": "0.10704",
+        "requestedAmount": "0.10704",
+        "netAmount": "0.10695",
+        "amountUSD": "7171.68"
+      },
+      "feeInfo": {
+        "networkFee": "9e-05",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "BTC",
+      "createdAt": 1780354300851,
+      "lastUpdated": 1780354334000,
+      "numOfConfirmations": 2,
+      "blockInfo": {
+        "blockHeight": "11834083",
+        "blockHash": "0x37c7160e2fd0df896bf8bf06481cb115e9ae43ecc4b07df3edeffd8ace2f7c20"
+      },
+      "customerRefId": "client_002",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1782811223000,
+    "data": {
+      "id": "b1e5d5a1-9c0e-428b-ac26-bd8d3a24d2ee",
+      "externalTxId": "VP-1BDBC812",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0x64930d99efb571a0a2e26064a3add6d89e8f7d085f7494119601316a2372a447",
+      "operation": "TRANSFER",
+      "note": "deposit for PT Karya Nusantara",
+      "assetId": "BTC",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0xd63bd3aab7d0a39d882907cfacd83457b0cad71d"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_51",
+        "name": "PT Karya Nusantara",
+        "address": "0x018e11209832bc7333d0a933816ed4175ea78b92"
+      },
+      "sourceAddress": "0xd63bd3aab7d0a39d882907cfacd83457b0cad71d",
+      "destinationAddress": "0x018e11209832bc7333d0a933816ed4175ea78b92",
+      "amountInfo": {
+        "amount": "1.486104",
+        "requestedAmount": "1.486104",
+        "netAmount": "1.485673",
+        "amountUSD": "99568.97"
+      },
+      "feeInfo": {
+        "networkFee": "0.00043095",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "BTC",
+      "createdAt": 1782811212645,
+      "lastUpdated": 1782811223000,
+      "numOfConfirmations": 14,
+      "blockInfo": {
+        "blockHeight": "13054754",
+        "blockHash": "0xeddab07a356a2fafd125cb902bf0d01697f6ba362557d50deecbf72c5079ab8a"
+      },
+      "customerRefId": "client_005",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1780562425000,
+    "data": {
+      "id": "d5a5b516-9029-479d-89fb-590fdb0fab4a",
+      "externalTxId": "VP-FD8D7BA8",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "e1434035ad3cf12d102fac85ababc5a50e37d7cce4413e64e3a9bce5319714f7",
+      "operation": "TRANSFER",
+      "note": "withdrawal for PT Karya Nusantara",
+      "assetId": "USDT_TRON",
+      "assetType": "TRON_TRC20",
+      "source": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_51",
+        "name": "PT Karya Nusantara",
+        "address": "Tju5WgoLcQZuNXCEjbLStJM8wEz4k8mUk1"
+      },
+      "destination": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "Tp6h3xcoNeYsTgvfQXZfcHwWsx468adLTH"
+      },
+      "sourceAddress": "Tju5WgoLcQZuNXCEjbLStJM8wEz4k8mUk1",
+      "destinationAddress": "Tp6h3xcoNeYsTgvfQXZfcHwWsx468adLTH",
+      "amountInfo": {
+        "amount": "18444.800459",
+        "requestedAmount": "18444.800459",
+        "netAmount": "18441.946338",
+        "amountUSD": "18401.17"
+      },
+      "feeInfo": {
+        "networkFee": "2.85412095",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "TRX",
+      "createdAt": 1780562410363,
+      "lastUpdated": 1780562425000,
+      "numOfConfirmations": 5,
+      "blockInfo": {
+        "blockHeight": "32137412",
+        "blockHash": "0x0c5e8a938162e1ae38f6e34d5c639309fa154fbc5af4d33891af8743080d61b4"
+      },
+      "customerRefId": "client_005",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1782153542000,
+    "data": {
+      "id": "d3f29943-96e5-4d25-b220-af5de3b6d0d9",
+      "externalTxId": "VP-BE49E22D",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0x53c6cdd854ae1d17e28864d6fa50a26808fd5f53cbafa5ee5dabb72eb7d57fb9",
+      "operation": "TRANSFER",
+      "note": "withdrawal for CV Sukses Makmur",
+      "assetId": "ETH",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_27",
+        "name": "CV Sukses Makmur",
+        "address": "0x185f3a14a40adb341db20cd075fb64ad288c82df"
+      },
+      "destination": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0xdef684c9b93a852ea6ac780a43330d71cc6f1b93"
+      },
+      "sourceAddress": "0x185f3a14a40adb341db20cd075fb64ad288c82df",
+      "destinationAddress": "0xdef684c9b93a852ea6ac780a43330d71cc6f1b93",
+      "amountInfo": {
+        "amount": "4.621244",
+        "requestedAmount": "4.621244",
+        "netAmount": "4.616572",
+        "amountUSD": "4.58"
+      },
+      "feeInfo": {
+        "networkFee": "0.00467241",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1782153508827,
+      "lastUpdated": 1782153542000,
+      "numOfConfirmations": 3,
+      "blockInfo": {
+        "blockHeight": "24304425",
+        "blockHash": "0x8965f53867ba3bd228475c1f71b9a08e583b633dd0caa6f915dd0538d7fa5b4a"
+      },
+      "customerRefId": "client_002",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1781348765000,
+    "data": {
+      "id": "fd216637-2df0-4ebe-80a7-2a4c7f539359",
+      "externalTxId": "VP-ABB79A8E",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0xe2a9a418bf4bcc59ac40364740af3fa5768e98a6ef9f89ffe7c99e40612951ee",
+      "operation": "TRANSFER",
+      "note": "withdrawal for PT Karya Nusantara",
+      "assetId": "BTC",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_51",
+        "name": "PT Karya Nusantara",
+        "address": "0xcb75d3cd3aa97bf9a01481272b0729ddabb71f29"
+      },
+      "destination": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0x3014ac8ec3aa6ae12f9a2c61c7b6c0debaa8ea04"
+      },
+      "sourceAddress": "0xcb75d3cd3aa97bf9a01481272b0729ddabb71f29",
+      "destinationAddress": "0x3014ac8ec3aa6ae12f9a2c61c7b6c0debaa8ea04",
+      "amountInfo": {
+        "amount": "0.418593",
+        "requestedAmount": "0.418593",
+        "netAmount": "0.418157",
+        "amountUSD": "28045.73"
+      },
+      "feeInfo": {
+        "networkFee": "0.00043634",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "BTC",
+      "createdAt": 1781348708820,
+      "lastUpdated": 1781348765000,
+      "numOfConfirmations": 14,
+      "blockInfo": {
+        "blockHeight": "14550549",
+        "blockHash": "0x6f7cde98655cb62dbf43779425adad51378f9b5e012c1fb3c8d21878fe3d5afe"
+      },
+      "customerRefId": "client_005",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1782153545000,
+    "data": {
+      "id": "12a8e1a3-4068-4811-af44-bf9ad4b76c40",
+      "externalTxId": "VP-BE49E22D",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0x53c6cdd854ae1d17e28864d6fa50a26808fd5f53cbafa5ee5dabb72eb7d57fb9",
+      "operation": "TRANSFER",
+      "note": "withdrawal for CV Sukses Makmur",
+      "assetId": "ETH",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_27",
+        "name": "CV Sukses Makmur",
+        "address": "0x185f3a14a40adb341db20cd075fb64ad288c82df"
+      },
+      "destination": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0xdef684c9b93a852ea6ac780a43330d71cc6f1b93"
+      },
+      "sourceAddress": "0x185f3a14a40adb341db20cd075fb64ad288c82df",
+      "destinationAddress": "0xdef684c9b93a852ea6ac780a43330d71cc6f1b93",
+      "amountInfo": {
+        "amount": "4.621244",
+        "requestedAmount": "4.621244",
+        "netAmount": "4.616572",
+        "amountUSD": "4.58"
+      },
+      "feeInfo": {
+        "networkFee": "0.00467241",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1782153508827,
+      "lastUpdated": 1782153542000,
+      "numOfConfirmations": 3,
+      "blockInfo": {
+        "blockHeight": "24304425",
+        "blockHash": "0x8965f53867ba3bd228475c1f71b9a08e583b633dd0caa6f915dd0538d7fa5b4a"
+      },
+      "customerRefId": "client_002",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1781533597000,
+    "data": {
+      "id": "5a4dad6a-5075-4310-a5d6-439ac0b992d8",
+      "externalTxId": "VP-CFF4A8DC",
+      "status": "FAILED",
+      "subStatus": "REJECTED_BY_BLOCKCHAIN",
+      "txHash": null,
+      "operation": "TRANSFER",
+      "note": "withdrawal for Toko Wijaya",
+      "assetId": "USDC_BASE",
+      "assetType": "ERC20",
+      "source": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_08",
+        "name": "Toko Wijaya",
+        "address": "0x2d64e49e86c7c4a32f65ee2bc099a54399247c18"
+      },
+      "destination": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0xaffc00d98d45f2f65811ee8f878369119c169cf0"
+      },
+      "sourceAddress": "",
+      "destinationAddress": "",
+      "amountInfo": {
+        "amount": "44579.669943",
+        "requestedAmount": "44579.669943",
+        "netAmount": "44578.629934",
+        "amountUSD": "44025.59"
+      },
+      "feeInfo": {
+        "networkFee": "1.04000924",
+        "serviceFee": "0",
+        "gasPrice": "49.94"
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1781533560956,
+      "lastUpdated": 1781533597000,
+      "numOfConfirmations": 0,
+      "blockInfo": {
+        "blockHeight": "18086771",
+        "blockHash": null
+      },
+      "customerRefId": "client_004",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1780806276000,
+    "data": {
+      "id": "3da5eb43-7c1f-4bf1-b78d-c8facc9a0ae2",
+      "externalTxId": "VP-D2E44D43",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0xab3ee250bd6ea30e5307de57cdf5d9724c2a2d8eae1cb08ca5c95a4a35f24cf5",
+      "operation": "TRANSFER",
+      "note": "withdrawal for Toko Wijaya",
+      "assetId": "USDC_BASE",
+      "assetType": "ERC20",
+      "source": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_08",
+        "name": "Toko Wijaya",
+        "address": "0xc259dea38f573b67f58f9efbde713cb02f20473f"
+      },
+      "destination": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0x82a79e286400ffd3fafcfe5e10daed68c35c0385"
+      },
+      "sourceAddress": "0xc259dea38f573b67f58f9efbde713cb02f20473f",
+      "destinationAddress": "0x82a79e286400ffd3fafcfe5e10daed68c35c0385",
+      "amountInfo": {
+        "amount": "37287.569072",
+        "requestedAmount": "37287.569072",
+        "netAmount": "37286.621749",
+        "amountUSD": "37334.96"
+      },
+      "feeInfo": {
+        "networkFee": "0.94732251",
+        "serviceFee": "0",
+        "gasPrice": "48.12"
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1780806252801,
+      "lastUpdated": 1780806276000,
+      "numOfConfirmations": 18,
+      "blockInfo": {
+        "blockHeight": "52495216",
+        "blockHash": "0xd0de87623d299e236b75d843761caa951075dd09ad0ca2d4872ef9593b99e853"
+      },
+      "customerRefId": "client_004",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1781739334000,
+    "data": {
+      "id": "80bcf73b-eae1-4989-99fc-8778f8d688b7",
+      "externalTxId": "VP-61848816",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0x884e481b8bf209beff2da24e66d97545c338e266afa5f7f748ecca8f47ae4e74",
+      "operation": "TRANSFER",
+      "note": "withdrawal for Toko Wijaya",
+      "assetId": "USDC_ERC20",
+      "assetType": "ERC20",
+      "source": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_08",
+        "name": "Toko Wijaya",
+        "address": "0xad0eee04dbfb4bbf2c8b49b59d510175308d8bff"
+      },
+      "destination": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0xd1d0b2878e708ffc1e45c149718ab86d43e337d0"
+      },
+      "sourceAddress": "0xad0eee04dbfb4bbf2c8b49b59d510175308d8bff",
+      "destinationAddress": "0xd1d0b2878e708ffc1e45c149718ab86d43e337d0",
+      "amountInfo": {
+        "amount": "4791.003356",
+        "requestedAmount": "4791.003356",
+        "netAmount": "4790.04566",
+        "amountUSD": "4830.05"
+      },
+      "feeInfo": {
+        "networkFee": "0.95769609",
+        "serviceFee": "0",
+        "gasPrice": "28.67"
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1781739298084,
+      "lastUpdated": 1781739334000,
+      "numOfConfirmations": 11,
+      "blockInfo": {
+        "blockHeight": "32668169",
+        "blockHash": "0xe9124626b66fa8386c9bd741fe777e6f4ed7256d7e4436ea84f067e7d5601930"
+      },
+      "customerRefId": "client_004",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1781258420000,
+    "data": {
+      "id": "1c971cab-6cba-4841-824b-afb24bfa4e3c",
+      "externalTxId": "VP-0776D0B2",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0x55c24bba7efa4e2ffaf89876435932572a3fca2927cf955e4fdccb072f48e89f",
+      "operation": "TRANSFER",
+      "note": "withdrawal for PT Karya Nusantara",
+      "assetId": "ETH",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_51",
+        "name": "PT Karya Nusantara",
+        "address": "0xbe6b8119ba347d843a6d49a09e77595b760be2e9"
+      },
+      "destination": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0xceb57e083d96e1241cfc233b263f606ab1bd86eb"
+      },
+      "sourceAddress": "0xbe6b8119ba347d843a6d49a09e77595b760be2e9",
+      "destinationAddress": "0xceb57e083d96e1241cfc233b263f606ab1bd86eb",
+      "amountInfo": {
+        "amount": "10.696358",
+        "requestedAmount": "10.696358",
+        "netAmount": "10.687514",
+        "amountUSD": "10.51"
+      },
+      "feeInfo": {
+        "networkFee": "0.00884375",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1781258370368,
+      "lastUpdated": 1781258420000,
+      "numOfConfirmations": 4,
+      "blockInfo": {
+        "blockHeight": "10301071",
+        "blockHash": "0xffdb4e80c49c946922c02e007f8d41e69c6bf998f59b75814615dad908982e36"
+      },
+      "customerRefId": "client_005",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1780857165000,
+    "data": {
+      "id": "bca92b97-d952-4fcf-9bce-2996f89e9726",
+      "externalTxId": "VP-4E618912",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "e4e29f18fae035bd463943e1f4a706305b57314355ed1fa0f4969c63f33d6925",
+      "operation": "TRANSFER",
+      "note": "deposit for PT Karya Nusantara",
+      "assetId": "USDT_TRON",
+      "assetType": "TRON_TRC20",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "TrwYCdVpLUzPVa89hx6FDN5yL3rpNfEPmp"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_51",
+        "name": "PT Karya Nusantara",
+        "address": "T5BdVvwEWKS7N7MLnNYSawJLDPQ6oAp5PT"
+      },
+      "sourceAddress": "TrwYCdVpLUzPVa89hx6FDN5yL3rpNfEPmp",
+      "destinationAddress": "T5BdVvwEWKS7N7MLnNYSawJLDPQ6oAp5PT",
+      "amountInfo": {
+        "amount": "33698.356591",
+        "requestedAmount": "33698.356591",
+        "netAmount": "33697.160562",
+        "amountUSD": "34357.74"
+      },
+      "feeInfo": {
+        "networkFee": "1.19602861",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "TRX",
+      "createdAt": 1780857133857,
+      "lastUpdated": 1780857165000,
+      "numOfConfirmations": 17,
+      "blockInfo": {
+        "blockHeight": "24380926",
+        "blockHash": "0x0c2e25c499cb60fb1ee628e6d2b4a435dbff4a2870e07d7d454c777203059ad9"
+      },
+      "customerRefId": "client_005",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1782031205000,
+    "data": {
+      "id": "77b13056-2d05-4a57-9e87-d70fa9c45fed",
+      "externalTxId": "VP-9BDA1665",
+      "status": "FAILED",
+      "subStatus": "REJECTED_BY_BLOCKCHAIN",
+      "txHash": null,
+      "operation": "TRANSFER",
+      "note": "deposit for PT Maju Bersama",
+      "assetId": "BTC",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0xf81daf0bb68b967c70febd50bcd25def68aa5cd9"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_14",
+        "name": "PT Maju Bersama",
+        "address": "0x86f9b7674868a6f827379058a3dbf1cfde3f9a92"
+      },
+      "sourceAddress": "",
+      "destinationAddress": "",
+      "amountInfo": {
+        "amount": "1.255729",
+        "requestedAmount": "1.255729",
+        "netAmount": "1.255404",
+        "amountUSD": "84133.84"
+      },
+      "feeInfo": {
+        "networkFee": "0.00032499",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "BTC",
+      "createdAt": 1782031149154,
+      "lastUpdated": 1782031205000,
+      "numOfConfirmations": 0,
+      "blockInfo": {
+        "blockHeight": "21900404",
+        "blockHash": null
+      },
+      "customerRefId": "client_001",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1782641557000,
+    "data": {
+      "id": "2ef347c7-996b-4375-be7e-046617edabae",
+      "externalTxId": "VP-D32B1118",
+      "status": "BROADCASTING",
+      "subStatus": "",
+      "txHash": null,
+      "operation": "TRANSFER",
+      "note": "withdrawal for PT Karya Nusantara",
+      "assetId": "USDC_BASE",
+      "assetType": "ERC20",
+      "source": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_51",
+        "name": "PT Karya Nusantara",
+        "address": "0xd13c0106e1932552f3804e2eedcba94d17bcb11a"
+      },
+      "destination": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0x2343aa1de45f7bbc824a2725fe76afbdfe884f08"
+      },
+      "sourceAddress": "",
+      "destinationAddress": "",
+      "amountInfo": {
+        "amount": "41099.154729",
+        "requestedAmount": "41099.154729",
+        "netAmount": "41095.438741",
+        "amountUSD": "40866.34"
+      },
+      "feeInfo": {
+        "networkFee": "3.71598758",
+        "serviceFee": "0",
+        "gasPrice": "34.21"
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1782641551521,
+      "lastUpdated": 1782641557000,
+      "numOfConfirmations": 0,
+      "blockInfo": {
+        "blockHeight": "39985725",
+        "blockHash": null
+      },
+      "customerRefId": "client_005",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1780734071000,
+    "data": {
+      "id": "0252d10d-c312-4b14-86dd-89810642e95f",
+      "externalTxId": "VP-2FA5B17B",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0x3bd712f1e924ed8e30109acd242e8898759dc7922351bc1ba39062139b3e36fe",
+      "operation": "TRANSFER",
+      "note": "deposit for CV Sukses Makmur",
+      "assetId": "BTC",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0x3942a8f2c5d563e79a6662cf54bab6abbab697df"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_27",
+        "name": "CV Sukses Makmur",
+        "address": "0xc8edc549714a7b7286f05da9b7c24fe34ad434d8"
+      },
+      "sourceAddress": "0x3942a8f2c5d563e79a6662cf54bab6abbab697df",
+      "destinationAddress": "0xc8edc549714a7b7286f05da9b7c24fe34ad434d8",
+      "amountInfo": {
+        "amount": "0.721949",
+        "requestedAmount": "0.721949",
+        "netAmount": "0.721666",
+        "amountUSD": "48370.58"
+      },
+      "feeInfo": {
+        "networkFee": "0.00028259",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "BTC",
+      "createdAt": 1780734043207,
+      "lastUpdated": 1780734071000,
+      "numOfConfirmations": 8,
+      "blockInfo": {
+        "blockHeight": "11512375",
+        "blockHash": "0x9950978791323b67fc0dede23cb62b0b4bb162752630f0b126d3f7145e8618ae"
+      },
+      "customerRefId": "client_002",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1782287770000,
+    "data": {
+      "id": "b8dc7574-9ceb-4851-9909-5cbe06b7df03",
+      "externalTxId": "VP-A83F4877",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "293331b04a9d1a172b2142ec9273366f89326e15263aa5560d275de51ba392a4",
+      "operation": "TRANSFER",
+      "note": "withdrawal for PT Emas Digital",
+      "assetId": "USDT_TRON",
+      "assetType": "TRON_TRC20",
+      "source": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_33",
+        "name": "PT Emas Digital",
+        "address": "TdLSPrpGkUqqP7FaNfMaAqzaxnCEsEUCJo"
+      },
+      "destination": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "TZyVhoDqeeiaHcJZwRFp3iuntarNaevwSo"
+      },
+      "sourceAddress": "TdLSPrpGkUqqP7FaNfMaAqzaxnCEsEUCJo",
+      "destinationAddress": "TZyVhoDqeeiaHcJZwRFp3iuntarNaevwSo",
+      "amountInfo": {
+        "amount": "1553.761387",
+        "requestedAmount": "1553.761387",
+        "netAmount": "1553.228108",
+        "amountUSD": "1547.37"
+      },
+      "feeInfo": {
+        "networkFee": "0.53327884",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "TRX",
+      "createdAt": 1782287717388,
+      "lastUpdated": 1782287770000,
+      "numOfConfirmations": 2,
+      "blockInfo": {
+        "blockHeight": "23508746",
+        "blockHash": "0x5a5ac589b57ebfceb6cc0b3e652fca18bbf5029673de56d7c3d3ce595e7786f5"
+      },
+      "customerRefId": "client_003",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1782494945000,
+    "data": {
+      "id": "25ee3e05-5882-442a-95ca-e8cad58039af",
+      "externalTxId": "VP-D1389435",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0xf2a76666397efb7bc342fcc330b233830350756b4f3a023faa5761f70448872f",
+      "operation": "TRANSFER",
+      "note": "withdrawal for PT Maju Bersama",
+      "assetId": "ETH",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_14",
+        "name": "PT Maju Bersama",
+        "address": "0x09930ee675f52ce605383235d932de4a119f90c3"
+      },
+      "destination": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0xdf453eccb9f0c7b3c694ce9eb4e94919ee288e8c"
+      },
+      "sourceAddress": "0x09930ee675f52ce605383235d932de4a119f90c3",
+      "destinationAddress": "0xdf453eccb9f0c7b3c694ce9eb4e94919ee288e8c",
+      "amountInfo": {
+        "amount": "13.655679",
+        "requestedAmount": "13.655679",
+        "netAmount": "13.649017",
+        "amountUSD": "13.61"
+      },
+      "feeInfo": {
+        "networkFee": "0.00666192",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1782494930043,
+      "lastUpdated": 1782494945000,
+      "numOfConfirmations": 15,
+      "blockInfo": {
+        "blockHeight": "17536868",
+        "blockHash": "0xba61c534b5d3278ff5e35f7924d17c19a76e1725dab40251f56ea8718152fa63"
+      },
+      "customerRefId": "client_001",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1781021951000,
+    "data": {
+      "id": "3db408fc-76a5-41f0-af0a-7cc5d0f2b254",
+      "externalTxId": "VP-188E9C97",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0x2a7f0f6072caf76d7d5b5f655019808be4f1c80e97c04735dfdafe7846e06507",
+      "operation": "TRANSFER",
+      "note": "withdrawal for PT Karya Nusantara",
+      "assetId": "ETH",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_51",
+        "name": "PT Karya Nusantara",
+        "address": "0x525b3d536677d1c3b54bfa20f8b2d1ac95518c2c"
+      },
+      "destination": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0xbc4084c30c0894127c91a556c9bbe9088f1de7f4"
+      },
+      "sourceAddress": "0x525b3d536677d1c3b54bfa20f8b2d1ac95518c2c",
+      "destinationAddress": "0xbc4084c30c0894127c91a556c9bbe9088f1de7f4",
+      "amountInfo": {
+        "amount": "2.673556",
+        "requestedAmount": "2.673556",
+        "netAmount": "2.671777",
+        "amountUSD": "2.69"
+      },
+      "feeInfo": {
+        "networkFee": "0.00177921",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1781021945763,
+      "lastUpdated": 1781021951000,
+      "numOfConfirmations": 4,
+      "blockInfo": {
+        "blockHeight": "43665580",
+        "blockHash": "0x2ae45c61d55123466dabe390f293e6960c1cc17509cee380781881cbd1af1f53"
+      },
+      "customerRefId": "client_005",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1781926794000,
+    "data": {
+      "id": "5d173b68-b113-44f6-97fd-b96c494eb2f9",
+      "externalTxId": "VP-96DE3F74",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "fa5599018dc13ede87b0452b2d095caff5e739e0f309b9d5a2258e8fd6e3f3de",
+      "operation": "TRANSFER",
+      "note": "deposit for Toko Wijaya",
+      "assetId": "USDT_TRON",
+      "assetType": "TRON_TRC20",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "TzDTQFHXQfREpf9GuBrYMHEgoEjRzRkgji"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_08",
+        "name": "Toko Wijaya",
+        "address": "TyAUCCdnWwwGnjgSeDbmLKpqhWiJPGbajp"
+      },
+      "sourceAddress": "TzDTQFHXQfREpf9GuBrYMHEgoEjRzRkgji",
+      "destinationAddress": "TyAUCCdnWwwGnjgSeDbmLKpqhWiJPGbajp",
+      "amountInfo": {
+        "amount": "46329.797313",
+        "requestedAmount": "46329.797313",
+        "netAmount": "46326.737459",
+        "amountUSD": "45977.92"
+      },
+      "feeInfo": {
+        "networkFee": "3.05985429",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "TRX",
+      "createdAt": 1781926742812,
+      "lastUpdated": 1781926794000,
+      "numOfConfirmations": 11,
+      "blockInfo": {
+        "blockHeight": "33119955",
+        "blockHash": "0x3f543e7eeda83decad79a0929cbe0c152a8baf296015d8110ab4533ca8eded58"
+      },
+      "customerRefId": "client_004",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1780451216000,
+    "data": {
+      "id": "942bb42d-6d97-4388-9520-6294fd0e5e4e",
+      "externalTxId": "VP-5F7EED4B",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "82720386bfa8e9596d44191192b749d53d6c595332897083294e0baa7e03a44b",
+      "operation": "TRANSFER",
+      "note": "deposit for PT Karya Nusantara",
+      "assetId": "USDT_TRON",
+      "assetType": "TRON_TRC20",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "Teh8Ug53JPubtDPUvWiXr3iXUPr4gqT7rP"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_51",
+        "name": "PT Karya Nusantara",
+        "address": "TiTvJQu9BaGsELoAuwXjpRAoCYFa4gWxUw"
+      },
+      "sourceAddress": "Teh8Ug53JPubtDPUvWiXr3iXUPr4gqT7rP",
+      "destinationAddress": "TiTvJQu9BaGsELoAuwXjpRAoCYFa4gWxUw",
+      "amountInfo": {
+        "amount": "48759.277282",
+        "requestedAmount": "48759.277282",
+        "netAmount": "48756.508322",
+        "amountUSD": "48795.53"
+      },
+      "feeInfo": {
+        "networkFee": "2.76896037",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "TRX",
+      "createdAt": 1780451163897,
+      "lastUpdated": 1780451216000,
+      "numOfConfirmations": 8,
+      "blockInfo": {
+        "blockHeight": "51325529",
+        "blockHash": "0x4c5dd0586fd78b250147ae316bb1ced79a46ce8830531783f90a968000ea8f32"
+      },
+      "customerRefId": "client_005",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1781105241000,
+    "data": {
+      "id": "2d6a6101-9f68-4d93-809f-2e69ebeb9cb8",
+      "externalTxId": "VP-BFEEAF2F",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0x5d3b31ced548b8b79eb20cb3fcccb992328ddbc0995bb2de0e776ca9348b3aa4",
+      "operation": "TRANSFER",
+      "note": "deposit for CV Sukses Makmur",
+      "assetId": "ETH",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0x896bf13cdf21da1ce3d4aa7e370f9f65495c16fc"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_27",
+        "name": "CV Sukses Makmur",
+        "address": "0xbef83c6bc18c7b375f853e8a9d5a90cb95c5947e"
+      },
+      "sourceAddress": "0x896bf13cdf21da1ce3d4aa7e370f9f65495c16fc",
+      "destinationAddress": "0xbef83c6bc18c7b375f853e8a9d5a90cb95c5947e",
+      "amountInfo": {
+        "amount": "17.15371",
+        "requestedAmount": "17.15371",
+        "netAmount": "17.149219",
+        "amountUSD": "17.44"
+      },
+      "feeInfo": {
+        "networkFee": "0.00449083",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1781105227424,
+      "lastUpdated": 1781105241000,
+      "numOfConfirmations": 17,
+      "blockInfo": {
+        "blockHeight": "44632401",
+        "blockHash": "0x5682dac432a44583e89fc7f518f248f46cd5654a12dd1dc6270def9c432c15cb"
+      },
+      "customerRefId": "client_002",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1781063164000,
+    "data": {
+      "id": "c21bd09c-dd85-4ca1-933d-c9ea5e71d3e9",
+      "externalTxId": "VP-110AEB82",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0x51d218aef77b14fffd15075333859e9502b4989b8a7b34d983b55dec07d12913",
+      "operation": "TRANSFER",
+      "note": "withdrawal for PT Maju Bersama",
+      "assetId": "USDT_ERC20",
+      "assetType": "ERC20",
+      "source": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_14",
+        "name": "PT Maju Bersama",
+        "address": "0x520ef3e1c6221cc45077d7237b20c671c988221e"
+      },
+      "destination": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0x9b7638563f2edadbe52739bf61fd131a2b7bece2"
+      },
+      "sourceAddress": "0x520ef3e1c6221cc45077d7237b20c671c988221e",
+      "destinationAddress": "0x9b7638563f2edadbe52739bf61fd131a2b7bece2",
+      "amountInfo": {
+        "amount": "12335.828575",
+        "requestedAmount": "12335.828575",
+        "netAmount": "12335.241429",
+        "amountUSD": "12531.29"
+      },
+      "feeInfo": {
+        "networkFee": "0.587146",
+        "serviceFee": "0",
+        "gasPrice": "30.19"
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1781063134938,
+      "lastUpdated": 1781063164000,
+      "numOfConfirmations": 3,
+      "blockInfo": {
+        "blockHeight": "14039578",
+        "blockHash": "0x996ceef9588db84555a33e15d9f650fbb67046d1499b408013fa198a44b3b12e"
+      },
+      "customerRefId": "client_001",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1781711284000,
+    "data": {
+      "id": "67a56504-1c64-47c4-8877-a5ff1d4826a7",
+      "externalTxId": "VP-A42AE42E",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0x7d00e13111e74044fd4dfb3cbae823eb461e339f546e655aebef139d4616be26",
+      "operation": "TRANSFER",
+      "note": "withdrawal for PT Emas Digital",
+      "assetId": "ETH",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_33",
+        "name": "PT Emas Digital",
+        "address": "0xff454760657d6ae23875efdfc0c739d706a9ec07"
+      },
+      "destination": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0xba82340c1faab7101df724f19cd8a95e7fa7fcac"
+      },
+      "sourceAddress": "0xff454760657d6ae23875efdfc0c739d706a9ec07",
+      "destinationAddress": "0xba82340c1faab7101df724f19cd8a95e7fa7fcac",
+      "amountInfo": {
+        "amount": "8.301887",
+        "requestedAmount": "8.301887",
+        "netAmount": "8.297898",
+        "amountUSD": "8.21"
+      },
+      "feeInfo": {
+        "networkFee": "0.00398938",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1781711234866,
+      "lastUpdated": 1781711284000,
+      "numOfConfirmations": 3,
+      "blockInfo": {
+        "blockHeight": "25584892",
+        "blockHash": "0x5499113072194e4e95ebd90440c245c1b18458bcbe28b3d1e1257f4a510218bd"
+      },
+      "customerRefId": "client_003",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1780572718000,
+    "data": {
+      "id": "a16d2e10-5213-4526-b9e7-9a2017c2be5e",
+      "externalTxId": "VP-74647C57",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0x7c1b5ab8e9097c495a3e9567d8df4355bc56dc327752ed7ee42bbbf59fdbd839",
+      "operation": "TRANSFER",
+      "note": "deposit for Toko Wijaya",
+      "assetId": "ETH",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0xea2376d989f3cd41addc2c13781bb5353a2df6b9"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_08",
+        "name": "Toko Wijaya",
+        "address": "0x4a18be24e1ab4280887e4916feb203ff44ce5f6b"
+      },
+      "sourceAddress": "0xea2376d989f3cd41addc2c13781bb5353a2df6b9",
+      "destinationAddress": "0x4a18be24e1ab4280887e4916feb203ff44ce5f6b",
+      "amountInfo": {
+        "amount": "12.936739",
+        "requestedAmount": "12.936739",
+        "netAmount": "12.934841",
+        "amountUSD": "13.19"
+      },
+      "feeInfo": {
+        "networkFee": "0.00189752",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1780572712229,
+      "lastUpdated": 1780572718000,
+      "numOfConfirmations": 10,
+      "blockInfo": {
+        "blockHeight": "47884158",
+        "blockHash": "0x625a01f0c821707e67f976158a8cb8e3e146c28fc4f06b57d9a233eb92a9ff65"
+      },
+      "customerRefId": "client_004",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1781951230000,
+    "data": {
+      "id": "53516c83-984c-4860-9f95-01b4ffb8ff90",
+      "externalTxId": "VP-697770FA",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0xc20f7a22e9e2d24134767380aa32ba01ae8785db130efd58e7d7c4699c6aedad",
+      "operation": "TRANSFER",
+      "note": "deposit for PT Maju Bersama",
+      "assetId": "ETH",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0xe7af1db5311d63b13dce3267d443b4b341836a28"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_14",
+        "name": "PT Maju Bersama",
+        "address": "0x65e1f2d2f9b3dac23807d61d0228c1e6d527d967"
+      },
+      "sourceAddress": "0xe7af1db5311d63b13dce3267d443b4b341836a28",
+      "destinationAddress": "0x65e1f2d2f9b3dac23807d61d0228c1e6d527d967",
+      "amountInfo": {
+        "amount": "17.601662",
+        "requestedAmount": "17.601662",
+        "netAmount": "17.594901",
+        "amountUSD": "17.44"
+      },
+      "feeInfo": {
+        "networkFee": "0.00676084",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1781951174412,
+      "lastUpdated": 1781951230000,
+      "numOfConfirmations": 16,
+      "blockInfo": {
+        "blockHeight": "26338762",
+        "blockHash": "0xcd7f93f20a0234d7d8bd3b244ae1f76a2950c9d8c501a69273966002e18e25b7"
+      },
+      "customerRefId": "client_001",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1781449767000,
+    "data": {
+      "id": "021d22f0-98c7-4697-b9dc-4b317d54d6b1",
+      "externalTxId": "VP-7B54B962",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0xa629caf59180a8ed66ffb695452dde012cd3393168a1d0a5a55d5e277d6ccdf0",
+      "operation": "TRANSFER",
+      "note": "withdrawal for PT Emas Digital",
+      "assetId": "ETH",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_33",
+        "name": "PT Emas Digital",
+        "address": "0x3136ddae747e4766fc0bc3bf61a76d42cd1d93d6"
+      },
+      "destination": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0xb8b400a5b2f22903427a494f596e7a9d8536fa75"
+      },
+      "sourceAddress": "0x3136ddae747e4766fc0bc3bf61a76d42cd1d93d6",
+      "destinationAddress": "0xb8b400a5b2f22903427a494f596e7a9d8536fa75",
+      "amountInfo": {
+        "amount": "3.507469",
+        "requestedAmount": "3.507469",
+        "netAmount": "3.500028",
+        "amountUSD": "3.48"
+      },
+      "feeInfo": {
+        "networkFee": "0.00744113",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1781449741721,
+      "lastUpdated": 1781449767000,
+      "numOfConfirmations": 12,
+      "blockInfo": {
+        "blockHeight": "26597730",
+        "blockHash": "0x1928a910547b5ef53f0ee1dfa7da0810ec81c993687c3b3422ee0aaaf5375703"
+      },
+      "customerRefId": "client_003",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1781274998000,
+    "data": {
+      "id": "0f2ca4a2-17e2-49c9-b6d9-22123544f9ab",
+      "externalTxId": "VP-EB8F6674",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0xa341e3e1251f91d278b8b3822046ecf8a365f94131cfd4e335131417c8ea1af6",
+      "operation": "TRANSFER",
+      "note": "withdrawal for PT Emas Digital",
+      "assetId": "BTC",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_33",
+        "name": "PT Emas Digital",
+        "address": "0x7b2a3d1f977d87107d98eadf15b5aad70bcdbba7"
+      },
+      "destination": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0xe7ff13012fbce7344a25d1e25bc66cc4739e6d28"
+      },
+      "sourceAddress": "0x7b2a3d1f977d87107d98eadf15b5aad70bcdbba7",
+      "destinationAddress": "0xe7ff13012fbce7344a25d1e25bc66cc4739e6d28",
+      "amountInfo": {
+        "amount": "0.380738",
+        "requestedAmount": "0.380738",
+        "netAmount": "0.380268",
+        "amountUSD": "25509.45"
+      },
+      "feeInfo": {
+        "networkFee": "0.00046983",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "BTC",
+      "createdAt": 1781274968170,
+      "lastUpdated": 1781274998000,
+      "numOfConfirmations": 5,
+      "blockInfo": {
+        "blockHeight": "51729669",
+        "blockHash": "0x22c6732d76bb8e2868593173df5a96558dd1ad71e7adb025c386bbf1d2b02176"
+      },
+      "customerRefId": "client_003",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1781094914000,
+    "data": {
+      "id": "c9b8f7bb-9e58-42e9-9bff-f49ff01dea70",
+      "externalTxId": "VP-37EC8D17",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0x878b31f9c902727529bb59eb7887a28a6dbff322949f036179e914b533819df8",
+      "operation": "TRANSFER",
+      "note": "deposit for CV Sukses Makmur",
+      "assetId": "BTC",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0x96a7a24aa4335ab5d1d5d60d2493769f93d039b3"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_27",
+        "name": "CV Sukses Makmur",
+        "address": "0xa9f41642618df38c00430a10d3ac20b5c4515fc1"
+      },
+      "sourceAddress": "0x96a7a24aa4335ab5d1d5d60d2493769f93d039b3",
+      "destinationAddress": "0xa9f41642618df38c00430a10d3ac20b5c4515fc1",
+      "amountInfo": {
+        "amount": "0.25885",
+        "requestedAmount": "0.25885",
+        "netAmount": "0.258615",
+        "amountUSD": "17342.95"
+      },
+      "feeInfo": {
+        "networkFee": "0.00023508",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "BTC",
+      "createdAt": 1781094907263,
+      "lastUpdated": 1781094914000,
+      "numOfConfirmations": 6,
+      "blockInfo": {
+        "blockHeight": "39818006",
+        "blockHash": "0x43e6c1bf865b66b7f597de2cc62e638072161a9759075ed324c73e8d475ff203"
+      },
+      "customerRefId": "client_002",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1781585346000,
+    "data": {
+      "id": "c7cf8345-ed70-4758-aeee-479220f451e5",
+      "externalTxId": "VP-2A8C6097",
+      "status": "FAILED",
+      "subStatus": "REJECTED_BY_BLOCKCHAIN",
+      "txHash": null,
+      "operation": "TRANSFER",
+      "note": "deposit for CV Sukses Makmur",
+      "assetId": "USDC_ERC20",
+      "assetType": "ERC20",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0xfe26a087566a1872f0f89a44e19f29a762b4847c"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_27",
+        "name": "CV Sukses Makmur",
+        "address": "0x2d4b911800586dff9bb7d3e0db2fa0bfb6d305c8"
+      },
+      "sourceAddress": "",
+      "destinationAddress": "",
+      "amountInfo": {
+        "amount": "29933.329349",
+        "requestedAmount": "29933.329349",
+        "netAmount": "29930.568174",
+        "amountUSD": "29442.52"
+      },
+      "feeInfo": {
+        "networkFee": "2.76117515",
+        "serviceFee": "0",
+        "gasPrice": "27.0"
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1781585321104,
+      "lastUpdated": 1781585346000,
+      "numOfConfirmations": 0,
+      "blockInfo": {
+        "blockHeight": "56449251",
+        "blockHash": null
+      },
+      "customerRefId": "client_002",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1782022775000,
+    "data": {
+      "id": "3158ac36-542e-421b-be02-8a906fb831b7",
+      "externalTxId": "VP-208EF7C5",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0x1c13941303daa9834b32f293a4a7475543eb0f259f828e616ec46cb0f4da5283",
+      "operation": "TRANSFER",
+      "note": "deposit for Toko Wijaya",
+      "assetId": "ETH",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0xedc0792f431f4cc66004d816cc5e6e9d30547878"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_08",
+        "name": "Toko Wijaya",
+        "address": "0x130edcf676f5116d895c1158701a25bfe9cfb4b8"
+      },
+      "sourceAddress": "0xedc0792f431f4cc66004d816cc5e6e9d30547878",
+      "destinationAddress": "0x130edcf676f5116d895c1158701a25bfe9cfb4b8",
+      "amountInfo": {
+        "amount": "17.154963",
+        "requestedAmount": "17.154963",
+        "netAmount": "17.146819",
+        "amountUSD": "17.17"
+      },
+      "feeInfo": {
+        "networkFee": "0.00814397",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1782022753562,
+      "lastUpdated": 1782022775000,
+      "numOfConfirmations": 18,
+      "blockInfo": {
+        "blockHeight": "48676956",
+        "blockHash": "0x097d3dbd4d4e911634512e71827c9e94618d491ac570b3075e865b46246d969b"
+      },
+      "customerRefId": "client_004",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1781894429000,
+    "data": {
+      "id": "36830d9f-f607-4fcf-b47b-a0f53404c17a",
+      "externalTxId": "VP-03E3A60B",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0x23ff16ca77b30f52e94d4a0cb47c604b05bd575507ffd2ff58ec9c3c09465548",
+      "operation": "TRANSFER",
+      "note": "deposit for CV Sukses Makmur",
+      "assetId": "ETH",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0x5268adbcb3c9e3a2f944cc636b4464de282d9a56"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_27",
+        "name": "CV Sukses Makmur",
+        "address": "0xad7771d719bb172e1e90e317a8e07b132c525b95"
+      },
+      "sourceAddress": "0x5268adbcb3c9e3a2f944cc636b4464de282d9a56",
+      "destinationAddress": "0xad7771d719bb172e1e90e317a8e07b132c525b95",
+      "amountInfo": {
+        "amount": "18.976294",
+        "requestedAmount": "18.976294",
+        "netAmount": "18.971162",
+        "amountUSD": "19.21"
+      },
+      "feeInfo": {
+        "networkFee": "0.00513157",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1781894421376,
+      "lastUpdated": 1781894429000,
+      "numOfConfirmations": 11,
+      "blockInfo": {
+        "blockHeight": "30891123",
+        "blockHash": "0xdeab190a7321abf8a0a4cdbaf4c9880f4d68c154aaec939e0742db9d54148b53"
+      },
+      "customerRefId": "client_002",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1780563489000,
+    "data": {
+      "id": "5b87b67e-a624-4ccb-b401-ca62b2d48893",
+      "externalTxId": "VP-D1FEA642",
+      "status": "BROADCASTING",
+      "subStatus": "",
+      "txHash": null,
+      "operation": "TRANSFER",
+      "note": "deposit for Toko Wijaya",
+      "assetId": "USDT_TRON",
+      "assetType": "TRON_TRC20",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "T6qk4Xy1UHGDb8KFWokGx1iuGjQcyYuGM4"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_08",
+        "name": "Toko Wijaya",
+        "address": "Tdi3UgGSyb6mm76t14ZPNFNPy45gtRi1fo"
+      },
+      "sourceAddress": "",
+      "destinationAddress": "",
+      "amountInfo": {
+        "amount": "14970.205096",
+        "requestedAmount": "14970.205096",
+        "netAmount": "14969.019595",
+        "amountUSD": "15118.1"
+      },
+      "feeInfo": {
+        "networkFee": "1.18550083",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "TRX",
+      "createdAt": 1780563459104,
+      "lastUpdated": 1780563489000,
+      "numOfConfirmations": 0,
+      "blockInfo": {
+        "blockHeight": "23012972",
+        "blockHash": null
+      },
+      "customerRefId": "client_004",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1780740481000,
+    "data": {
+      "id": "b78ee76d-6709-4f8c-9eea-91ee2e99d99b",
+      "externalTxId": "VP-063F0F60",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0xf4f07587cae458e348625605b72cd579b03fb7fa1f50d0b7bb53ff9478fcdae3",
+      "operation": "TRANSFER",
+      "note": "withdrawal for PT Maju Bersama",
+      "assetId": "USDC_ERC20",
+      "assetType": "ERC20",
+      "source": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_14",
+        "name": "PT Maju Bersama",
+        "address": "0xb661d57ae30a937573438cecfb50ed28159ccef0"
+      },
+      "destination": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0x4c00be224d0ae5433129a66d7bc2a85edd65095d"
+      },
+      "sourceAddress": "0xb661d57ae30a937573438cecfb50ed28159ccef0",
+      "destinationAddress": "0x4c00be224d0ae5433129a66d7bc2a85edd65095d",
+      "amountInfo": {
+        "amount": "13535.980446",
+        "requestedAmount": "13535.980446",
+        "netAmount": "13534.723189",
+        "amountUSD": "13624.04"
+      },
+      "feeInfo": {
+        "networkFee": "1.25725707",
+        "serviceFee": "0",
+        "gasPrice": "16.58"
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1780740433169,
+      "lastUpdated": 1780740481000,
+      "numOfConfirmations": 16,
+      "blockInfo": {
+        "blockHeight": "48316458",
+        "blockHash": "0xd54eb6d1153594a900e7fa0d0a6830cd4b08972f15c85f7dbefb789e31136d27"
+      },
+      "customerRefId": "client_001",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1780916054000,
+    "data": {
+      "id": "f6df6c6c-e617-4892-bedb-f8ee9066fb94",
+      "externalTxId": "VP-D8FA0CE7",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0x55e5ee9fdf7df5cb4a5c40431439c3e37d4227667e1913766395991d08f9240c",
+      "operation": "TRANSFER",
+      "note": "deposit for CV Sukses Makmur",
+      "assetId": "USDC_BASE",
+      "assetType": "ERC20",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0x2060a940a8e1eddf3ad97e5c5958f2f7e6cb64db"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_27",
+        "name": "CV Sukses Makmur",
+        "address": "0x6fffd54ebdeac289fd4bc877212dcfef7706f682"
+      },
+      "sourceAddress": "0x2060a940a8e1eddf3ad97e5c5958f2f7e6cb64db",
+      "destinationAddress": "0x6fffd54ebdeac289fd4bc877212dcfef7706f682",
+      "amountInfo": {
+        "amount": "40393.986199",
+        "requestedAmount": "40393.986199",
+        "netAmount": "40393.166324",
+        "amountUSD": "39862.1"
+      },
+      "feeInfo": {
+        "networkFee": "0.81987474",
+        "serviceFee": "0",
+        "gasPrice": "17.11"
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1780916030090,
+      "lastUpdated": 1780916054000,
+      "numOfConfirmations": 10,
+      "blockInfo": {
+        "blockHeight": "17206970",
+        "blockHash": "0xe0ccb2ab4819f675cc0f7e50766af652f7ef6b8f8f2929df39f951198f203be5"
+      },
+      "customerRefId": "client_002",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1780582890000,
+    "data": {
+      "id": "a14a99a0-1761-485b-9bc6-018864d6e96f",
+      "externalTxId": "VP-7D269926",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "16bf4ab7e59f3ec10c39f80980ecac15d0c8a74c94c7571b2746f89ecbd4e70c",
+      "operation": "TRANSFER",
+      "note": "deposit for PT Karya Nusantara",
+      "assetId": "USDT_TRON",
+      "assetType": "TRON_TRC20",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "TpWENU4Q9vzA1MLEjgZPrSdCYzT16d7wnL"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_51",
+        "name": "PT Karya Nusantara",
+        "address": "TQzoG9Ag9QeEkz1pU27YwEcH9urDy6HQpu"
+      },
+      "sourceAddress": "TpWENU4Q9vzA1MLEjgZPrSdCYzT16d7wnL",
+      "destinationAddress": "TQzoG9Ag9QeEkz1pU27YwEcH9urDy6HQpu",
+      "amountInfo": {
+        "amount": "40795.230672",
+        "requestedAmount": "40795.230672",
+        "netAmount": "40793.091549",
+        "amountUSD": "40525.32"
+      },
+      "feeInfo": {
+        "networkFee": "2.1391229",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "TRX",
+      "createdAt": 1780582858661,
+      "lastUpdated": 1780582890000,
+      "numOfConfirmations": 15,
+      "blockInfo": {
+        "blockHeight": "22278795",
+        "blockHash": "0x31450cec549ee1431199b2dc2d1841484fe3e805e79b9180a9d138f0d994a155"
+      },
+      "customerRefId": "client_005",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1781638581000,
+    "data": {
+      "id": "c1caf143-1bd9-4cdb-ae35-838ddf120be5",
+      "externalTxId": "VP-29C7521D",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0x78284a40925cd6cfffd44fb8b3e2bab3c26491f35410b064d7700484323d53ba",
+      "operation": "TRANSFER",
+      "note": "withdrawal for PT Karya Nusantara",
+      "assetId": "BTC",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_51",
+        "name": "PT Karya Nusantara",
+        "address": "0x72c9b134ca70c61058dde625e8e86477fe739f06"
+      },
+      "destination": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0x258a8ddb925de5826c790df07f223047111ff6d5"
+      },
+      "sourceAddress": "0x72c9b134ca70c61058dde625e8e86477fe739f06",
+      "destinationAddress": "0x258a8ddb925de5826c790df07f223047111ff6d5",
+      "amountInfo": {
+        "amount": "1.346919",
+        "requestedAmount": "1.346919",
+        "netAmount": "1.346529",
+        "amountUSD": "90243.57"
+      },
+      "feeInfo": {
+        "networkFee": "0.00039025",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "BTC",
+      "createdAt": 1781638554445,
+      "lastUpdated": 1781638581000,
+      "numOfConfirmations": 4,
+      "blockInfo": {
+        "blockHeight": "53296875",
+        "blockHash": "0xe9d75cd751d1872ce535dbf498d1fe6a8ba5fbd72d254869abbf6e9af8b7da2c"
+      },
+      "customerRefId": "client_005",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1782355872000,
+    "data": {
+      "id": "26bbe379-7d74-41ea-9b5c-2e41411243a6",
+      "externalTxId": "VP-096583D4",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0xe9dfeb83f0caf1440a33a86e8cddb3a23e6599f0e594b0edce9637fed6fce7c3",
+      "operation": "TRANSFER",
+      "note": "deposit for Toko Wijaya",
+      "assetId": "USDC_BASE",
+      "assetType": "ERC20",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0x8c20516d2f825cb9c06707b8ebf27302730c4621"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_08",
+        "name": "Toko Wijaya",
+        "address": "0x69ca34a05e5e9dc71e14d0007648b4cf44b90c79"
+      },
+      "sourceAddress": "0x8c20516d2f825cb9c06707b8ebf27302730c4621",
+      "destinationAddress": "0x69ca34a05e5e9dc71e14d0007648b4cf44b90c79",
+      "amountInfo": {
+        "amount": "69238.944392",
+        "requestedAmount": "69238.944392",
+        "netAmount": "69169.705448",
+        "amountUSD": "69238.94"
+      },
+      "feeInfo": {
+        "networkFee": "69.23894439",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1782355842000,
+      "lastUpdated": 1782355872000,
+      "numOfConfirmations": 9,
+      "blockInfo": {
+        "blockHeight": "53521055",
+        "blockHash": "0xe9dfeb83f0caf1440a33a86e8cddb3a23e6599f0e594b0edce9637fed6fce7c3"
+      },
+      "customerRefId": "client_004",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1781403938000,
+    "data": {
+      "id": "081db458-fadf-4e88-aad6-d065622b2974",
+      "externalTxId": "VP-662186EA",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0x226f19e2f1ad9b465bccc443a974c13d98a6a46618838d20d2c2a5f13d1eea9e",
+      "operation": "TRANSFER",
+      "note": "deposit for PT Emas Digital",
+      "assetId": "USDC_ERC20",
+      "assetType": "ERC20",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0x7195ad4f484628ab86abf695a9f8c8af258ffc92"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_33",
+        "name": "PT Emas Digital",
+        "address": "0x48acebf31ba33b6acd85f37a9cb3b47d98b14b21"
+      },
+      "sourceAddress": "0x7195ad4f484628ab86abf695a9f8c8af258ffc92",
+      "destinationAddress": "0x48acebf31ba33b6acd85f37a9cb3b47d98b14b21",
+      "amountInfo": {
+        "amount": "6029.910591",
+        "requestedAmount": "6029.910591",
+        "netAmount": "6023.88068",
+        "amountUSD": "6029.91"
+      },
+      "feeInfo": {
+        "networkFee": "6.02991059",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1781403908000,
+      "lastUpdated": 1781403938000,
+      "numOfConfirmations": 10,
+      "blockInfo": {
+        "blockHeight": "20629581",
+        "blockHash": "0x226f19e2f1ad9b465bccc443a974c13d98a6a46618838d20d2c2a5f13d1eea9e"
+      },
+      "customerRefId": "client_003",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1782606502000,
+    "data": {
+      "id": "aed770cc-7f70-4f7a-8c90-9cb68bd6ba90",
+      "externalTxId": "VP-B046D1C7",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0x099441550cf095bb97fc6a64cf282aab9a885c7b29ead4b2e69cb54f58ea8429",
+      "operation": "TRANSFER",
+      "note": "deposit for PT Maju Bersama",
+      "assetId": "USDC_ERC20",
+      "assetType": "ERC20",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0x2b157d23e78eb0d26088513c951619b51cf490ca"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_14",
+        "name": "PT Maju Bersama",
+        "address": "0xfa66fff1dd8be6e93aea55591ea69d9ab5cd7aeb"
+      },
+      "sourceAddress": "0x2b157d23e78eb0d26088513c951619b51cf490ca",
+      "destinationAddress": "0xfa66fff1dd8be6e93aea55591ea69d9ab5cd7aeb",
+      "amountInfo": {
+        "amount": "15869.525725",
+        "requestedAmount": "15869.525725",
+        "netAmount": "15853.656199",
+        "amountUSD": "15869.53"
+      },
+      "feeInfo": {
+        "networkFee": "15.86952572",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1782606472000,
+      "lastUpdated": 1782606502000,
+      "numOfConfirmations": 15,
+      "blockInfo": {
+        "blockHeight": "24072108",
+        "blockHash": "0x099441550cf095bb97fc6a64cf282aab9a885c7b29ead4b2e69cb54f58ea8429"
+      },
+      "customerRefId": "client_001",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1782851804000,
+    "data": {
+      "id": "46618f44-befb-4fa5-a3a0-868286277c44",
+      "externalTxId": "VP-D1A8A437",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0x0dc2a6ca1bea28b7aa56657ed0032b10b6c87b8b963a9625f8d605200debe364",
+      "operation": "TRANSFER",
+      "note": "deposit for PT Karya Nusantara",
+      "assetId": "BTC",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0x416db2aca235d6719b045d0608bea8cb60150f8b"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_51",
+        "name": "PT Karya Nusantara",
+        "address": "0xd6d07a81e102917fcc8610199bcdab5d71153b1f"
+      },
+      "sourceAddress": "0x416db2aca235d6719b045d0608bea8cb60150f8b",
+      "destinationAddress": "0xd6d07a81e102917fcc8610199bcdab5d71153b1f",
+      "amountInfo": {
+        "amount": "0.913412",
+        "requestedAmount": "0.913412",
+        "netAmount": "0.912499",
+        "amountUSD": "0.91"
+      },
+      "feeInfo": {
+        "networkFee": "0.00091341",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1782851774000,
+      "lastUpdated": 1782851804000,
+      "numOfConfirmations": 10,
+      "blockInfo": {
+        "blockHeight": "38924286",
+        "blockHash": "0x0dc2a6ca1bea28b7aa56657ed0032b10b6c87b8b963a9625f8d605200debe364"
+      },
+      "customerRefId": "client_005",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1781345685000,
+    "data": {
+      "id": "26c026df-cffb-486d-b192-4fa4f6b24c53",
+      "externalTxId": "VP-866E49A5",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0xbd3793e722c845c39366db6bba2d0d96a5d987584fb53dafe82d2e836262c54a",
+      "operation": "TRANSFER",
+      "note": "deposit for PT Emas Digital",
+      "assetId": "BTC",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0x49492f7b8727d21f2f00946ad1eaae1a052155d4"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_33",
+        "name": "PT Emas Digital",
+        "address": "0x2514f6c30deb8125e8c4a335149138cb9d7ac4a9"
+      },
+      "sourceAddress": "0x49492f7b8727d21f2f00946ad1eaae1a052155d4",
+      "destinationAddress": "0x2514f6c30deb8125e8c4a335149138cb9d7ac4a9",
+      "amountInfo": {
+        "amount": "0.494959",
+        "requestedAmount": "0.494959",
+        "netAmount": "0.494464",
+        "amountUSD": "0.49"
+      },
+      "feeInfo": {
+        "networkFee": "0.00049496",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1781345655000,
+      "lastUpdated": 1781345685000,
+      "numOfConfirmations": 5,
+      "blockInfo": {
+        "blockHeight": "33983610",
+        "blockHash": "0xbd3793e722c845c39366db6bba2d0d96a5d987584fb53dafe82d2e836262c54a"
+      },
+      "customerRefId": "client_003",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1781383916000,
+    "data": {
+      "id": "16dba97d-cf0b-4246-a667-aee679c2e993",
+      "externalTxId": "VP-2A5DE361",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0x9ed655d4dc4059469233028b0562f7b0166ac0c139d143c38cbafbb8df94babb",
+      "operation": "TRANSFER",
+      "note": "deposit for PT Maju Bersama",
+      "assetId": "USDT_ERC20",
+      "assetType": "ERC20",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0xcc7bcd8b155e6d8cb7f54f521f80beb8786356b6"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_14",
+        "name": "PT Maju Bersama",
+        "address": "0x90d2f447426409c64c30ddf081423951c7c7d38d"
+      },
+      "sourceAddress": "0xcc7bcd8b155e6d8cb7f54f521f80beb8786356b6",
+      "destinationAddress": "0x90d2f447426409c64c30ddf081423951c7c7d38d",
+      "amountInfo": {
+        "amount": "14751.005128",
+        "requestedAmount": "14751.005128",
+        "netAmount": "14736.254123",
+        "amountUSD": "14751.01"
+      },
+      "feeInfo": {
+        "networkFee": "14.75100513",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1781383886000,
+      "lastUpdated": 1781383916000,
+      "numOfConfirmations": 18,
+      "blockInfo": {
+        "blockHeight": "20434047",
+        "blockHash": "0x9ed655d4dc4059469233028b0562f7b0166ac0c139d143c38cbafbb8df94babb"
+      },
+      "customerRefId": "client_001",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1780325387000,
+    "data": {
+      "id": "dcd630bd-c9ff-4369-badd-429c05dffb32",
+      "externalTxId": "VP-3BDF5244",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "6dad0cc77cd2a2900a11b27304b7054714367819fd637cf262e9c4755aa33d05",
+      "operation": "TRANSFER",
+      "note": "deposit for PT Emas Digital",
+      "assetId": "USDT_TRON",
+      "assetType": "TRON_TRC20",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "TAgzJ4CLtvHMonpjJAyL9FVktDaSQU8mEi"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_33",
+        "name": "PT Emas Digital",
+        "address": "T1TDfvnt5hqtrQ1jtTQoi33tvCyHYyYLtD"
+      },
+      "sourceAddress": "TAgzJ4CLtvHMonpjJAyL9FVktDaSQU8mEi",
+      "destinationAddress": "T1TDfvnt5hqtrQ1jtTQoi33tvCyHYyYLtD",
+      "amountInfo": {
+        "amount": "2019.889803",
+        "requestedAmount": "2019.889803",
+        "netAmount": "2017.869913",
+        "amountUSD": "2019.89"
+      },
+      "feeInfo": {
+        "networkFee": "2.0198898",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "TRX",
+      "createdAt": 1780325357000,
+      "lastUpdated": 1780325387000,
+      "numOfConfirmations": 8,
+      "blockInfo": {
+        "blockHeight": "51284712",
+        "blockHash": "6dad0cc77cd2a2900a11b27304b7054714367819fd637cf262e9c4755aa33d05"
+      },
+      "customerRefId": "client_003",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1781746208000,
+    "data": {
+      "id": "36c45897-2d7e-48e1-b59e-45bd600146c4",
+      "externalTxId": "VP-85624888",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0x4e92ee253b68fad76e0bc8d2482dba29dc6ae93af9d126998701b84be94ddd7e",
+      "operation": "TRANSFER",
+      "note": "deposit for PT Maju Bersama",
+      "assetId": "ETH",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0x6c16aae96ff05bd043be60124c8edfdec9ce1b8d"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_14",
+        "name": "PT Maju Bersama",
+        "address": "0x286296e8b3a0ee1321e4686c02970ff0f6576344"
+      },
+      "sourceAddress": "0x6c16aae96ff05bd043be60124c8edfdec9ce1b8d",
+      "destinationAddress": "0x286296e8b3a0ee1321e4686c02970ff0f6576344",
+      "amountInfo": {
+        "amount": "7.840387",
+        "requestedAmount": "7.840387",
+        "netAmount": "7.832547",
+        "amountUSD": "7.84"
+      },
+      "feeInfo": {
+        "networkFee": "0.00784039",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1781746178000,
+      "lastUpdated": 1781746208000,
+      "numOfConfirmations": 15,
+      "blockInfo": {
+        "blockHeight": "50124383",
+        "blockHash": "0x4e92ee253b68fad76e0bc8d2482dba29dc6ae93af9d126998701b84be94ddd7e"
+      },
+      "customerRefId": "client_001",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1782219394000,
+    "data": {
+      "id": "8495c1de-7aae-4f96-895f-d51dca20558c",
+      "externalTxId": "VP-57207758",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0xfe9f09d83a4d924644c2250d048a135a7d2efa554ca1840dde2c87ba407d23c0",
+      "operation": "TRANSFER",
+      "note": "deposit for PT Karya Nusantara",
+      "assetId": "ETH",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0xfbf46779eb40fe5b5df6e01b798777ac87d98fd9"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_51",
+        "name": "PT Karya Nusantara",
+        "address": "0x8fadf6a87295948a6ee84ae39c9c736b5d6cc8ea"
+      },
+      "sourceAddress": "0xfbf46779eb40fe5b5df6e01b798777ac87d98fd9",
+      "destinationAddress": "0x8fadf6a87295948a6ee84ae39c9c736b5d6cc8ea",
+      "amountInfo": {
+        "amount": "17.380888",
+        "requestedAmount": "17.380888",
+        "netAmount": "17.363507",
+        "amountUSD": "17.38"
+      },
+      "feeInfo": {
+        "networkFee": "0.01738089",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1782219364000,
+      "lastUpdated": 1782219394000,
+      "numOfConfirmations": 8,
+      "blockInfo": {
+        "blockHeight": "54120219",
+        "blockHash": "0xfe9f09d83a4d924644c2250d048a135a7d2efa554ca1840dde2c87ba407d23c0"
+      },
+      "customerRefId": "client_005",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1782486514000,
+    "data": {
+      "id": "9cebdb48-15b7-47fd-b081-8989a786f94b",
+      "externalTxId": "VP-7892F704",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0xc35dc62c6229e6011f01e3c13e7f8f156bda8aca1df05c54780264e7e0843bff",
+      "operation": "TRANSFER",
+      "note": "deposit for PT Emas Digital",
+      "assetId": "ETH",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0x94a15335234f3b814ab7ee85ad62640b08958a9f"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_33",
+        "name": "PT Emas Digital",
+        "address": "0xd1187e3fb1cb9485e70c1ca816f0b279620bcd35"
+      },
+      "sourceAddress": "0x94a15335234f3b814ab7ee85ad62640b08958a9f",
+      "destinationAddress": "0xd1187e3fb1cb9485e70c1ca816f0b279620bcd35",
+      "amountInfo": {
+        "amount": "15.352163",
+        "requestedAmount": "15.352163",
+        "netAmount": "15.336811",
+        "amountUSD": "15.35"
+      },
+      "feeInfo": {
+        "networkFee": "0.01535216",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1782486484000,
+      "lastUpdated": 1782486514000,
+      "numOfConfirmations": 18,
+      "blockInfo": {
+        "blockHeight": "23988701",
+        "blockHash": "0xc35dc62c6229e6011f01e3c13e7f8f156bda8aca1df05c54780264e7e0843bff"
+      },
+      "customerRefId": "client_003",
+      "client_type": "B2B"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1781047865000,
+    "data": {
+      "id": "fc63ea51-2c18-41bc-93ed-6e8fdce9c88a",
+      "externalTxId": "VP-3C551332",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0x54c98e3e8e88d5afd03c2055d7a8ff8f1506f0efcef9568d7ccb514d91c4d6ce",
+      "operation": "TRANSFER",
+      "note": "deposit for user_p6q7r8",
+      "assetId": "ETH",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0x4c9bcc04cc17a8d8d899496a100210c0e7ac2be5"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_b2c_p6q7r8",
+        "name": "user_p6q7r8",
+        "address": "0x9fa1ff30f423f149687afd165baea2d94501c099"
+      },
+      "sourceAddress": "0x4c9bcc04cc17a8d8d899496a100210c0e7ac2be5",
+      "destinationAddress": "0x9fa1ff30f423f149687afd165baea2d94501c099",
+      "amountInfo": {
+        "amount": "3.486666",
+        "requestedAmount": "3.486666",
+        "netAmount": "3.479699",
+        "amountUSD": "3.49"
+      },
+      "feeInfo": {
+        "networkFee": "0.00696737",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1781047812088,
+      "lastUpdated": 1781047865000,
+      "numOfConfirmations": 11,
+      "blockInfo": {
+        "blockHeight": "55549720",
+        "blockHash": "0x5aebd33099d068edcbab6ca2f1646bbe55905e79bf2339b523006be1347ef51f"
+      },
+      "customerRefId": "user_p6q7r8",
+      "client_type": "B2C"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1782803186000,
+    "data": {
+      "id": "174ecb2a-2d4c-41dc-82b1-f554a25f619c",
+      "externalTxId": "VP-D05DAD5E",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0xa0e0a57e25eefc013068932827a04dda7eea716d5c2cdb2fcd6c0946066a4e21",
+      "operation": "TRANSFER",
+      "note": "withdrawal for user_m3n4o5",
+      "assetId": "BTC",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_b2c_m3n4o5",
+        "name": "user_m3n4o5",
+        "address": "0xaff246c4dae10cbe6875def14d8eee3bfff10293"
+      },
+      "destination": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0x6cd17845d18a40840d4bd276c440574ad18f531d"
+      },
+      "sourceAddress": "0xaff246c4dae10cbe6875def14d8eee3bfff10293",
+      "destinationAddress": "0x6cd17845d18a40840d4bd276c440574ad18f531d",
+      "amountInfo": {
+        "amount": "0.159549",
+        "requestedAmount": "0.159549",
+        "netAmount": "0.159302",
+        "amountUSD": "0.16"
+      },
+      "feeInfo": {
+        "networkFee": "0.00024661",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "BTC",
+      "createdAt": 1782803150510,
+      "lastUpdated": 1782803186000,
+      "numOfConfirmations": 18,
+      "blockInfo": {
+        "blockHeight": "44918918",
+        "blockHash": "0xcaeba856b8539b8c588285b99075548e55bdf74e8a921bf31a6a22c4d796de14"
+      },
+      "customerRefId": "user_m3n4o5",
+      "client_type": "B2C"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1782251781000,
+    "data": {
+      "id": "31e88749-2fb2-410c-99e7-334cfb1fa7af",
+      "externalTxId": "VP-9B87394A",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0x6e8464e5000485243da8df77c8fcc21204f65d21aa49cd6f702905096fb42696",
+      "operation": "TRANSFER",
+      "note": "deposit for user_s9t0u1",
+      "assetId": "USDT_ERC20",
+      "assetType": "ERC20",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0xf37f1784ae817f0c802893064d802f281f298580"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_b2c_s9t0u1",
+        "name": "user_s9t0u1",
+        "address": "0x903116735b844f727d76863a292f9e77fcad52a3"
+      },
+      "sourceAddress": "0xf37f1784ae817f0c802893064d802f281f298580",
+      "destinationAddress": "0x903116735b844f727d76863a292f9e77fcad52a3",
+      "amountInfo": {
+        "amount": "920.711585",
+        "requestedAmount": "920.711585",
+        "netAmount": "919.955418",
+        "amountUSD": "920.71"
+      },
+      "feeInfo": {
+        "networkFee": "0.75616712",
+        "serviceFee": "0",
+        "gasPrice": "47.77"
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1782251723527,
+      "lastUpdated": 1782251781000,
+      "numOfConfirmations": 3,
+      "blockInfo": {
+        "blockHeight": "32066989",
+        "blockHash": "0x670d345a83d5e0c1770e8abb28788af21e20037a4e611abe664faffc1a7f2df3"
+      },
+      "customerRefId": "user_s9t0u1",
+      "client_type": "B2C"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1781001533000,
+    "data": {
+      "id": "9d64278f-0642-4b8d-af2c-c056585094dc",
+      "externalTxId": "VP-B71BB041",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0xad31ea02c44250594687e32442daf860c5faf8993710a40595d387548141fa27",
+      "operation": "TRANSFER",
+      "note": "withdrawal for user_p6q7r8",
+      "assetId": "ETH",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_b2c_p6q7r8",
+        "name": "user_p6q7r8",
+        "address": "0x8176a2ae7aabc5b933d89496a6753b35d0895314"
+      },
+      "destination": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0x3c0bf5fcccc24b49b623b44d33442a091985eb21"
+      },
+      "sourceAddress": "0x8176a2ae7aabc5b933d89496a6753b35d0895314",
+      "destinationAddress": "0x3c0bf5fcccc24b49b623b44d33442a091985eb21",
+      "amountInfo": {
+        "amount": "2.719516",
+        "requestedAmount": "2.719516",
+        "netAmount": "2.715586",
+        "amountUSD": "2.72"
+      },
+      "feeInfo": {
+        "networkFee": "0.00392996",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1781001505594,
+      "lastUpdated": 1781001533000,
+      "numOfConfirmations": 5,
+      "blockInfo": {
+        "blockHeight": "55941428",
+        "blockHash": "0x5fbb3c54efa960159cc5411f96c29fd0b019e1243eb91f7d6ee53ec1ebb73ecb"
+      },
+      "customerRefId": "user_p6q7r8",
+      "client_type": "B2C"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1780654939000,
+    "data": {
+      "id": "547eee36-0fc6-4cbb-94c1-f0f9729863fc",
+      "externalTxId": "VP-2D7E5B76",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0x45e4d4ea110cbc9f888f89ead768a961004987422804b5cee4355579659e24fa",
+      "operation": "TRANSFER",
+      "note": "deposit for user_g7h8i9",
+      "assetId": "ETH",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0x5de5883710ea90d602885451f6861de9ecf80536"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_b2c_g7h8i9",
+        "name": "user_g7h8i9",
+        "address": "0xe683f86122f31f665c1ed5e84b7c880d1a3abfa7"
+      },
+      "sourceAddress": "0x5de5883710ea90d602885451f6861de9ecf80536",
+      "destinationAddress": "0xe683f86122f31f665c1ed5e84b7c880d1a3abfa7",
+      "amountInfo": {
+        "amount": "3.970733",
+        "requestedAmount": "3.970733",
+        "netAmount": "3.968552",
+        "amountUSD": "3.97"
+      },
+      "feeInfo": {
+        "networkFee": "0.00218118",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1780654911148,
+      "lastUpdated": 1780654939000,
+      "numOfConfirmations": 16,
+      "blockInfo": {
+        "blockHeight": "54435031",
+        "blockHash": "0x78cd4b45314b5ff6b5ec49ae34241ac3f5205e29540e0983dd78f35e5dcf1e48"
+      },
+      "customerRefId": "user_g7h8i9",
+      "client_type": "B2C"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1781840048000,
+    "data": {
+      "id": "25a88b76-584f-4a3b-900c-9182b075fcbd",
+      "externalTxId": "VP-27773211",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0x6ab7de4485d7159689631daf4fa10149f9180cefce5ca9d07aae8d33a0483ed3",
+      "operation": "TRANSFER",
+      "note": "withdrawal for user_g7h8i9",
+      "assetId": "USDC_BASE",
+      "assetType": "ERC20",
+      "source": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_b2c_g7h8i9",
+        "name": "user_g7h8i9",
+        "address": "0xda976134f8425dd13c3494acb540272318f6e162"
+      },
+      "destination": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0xed391e4f0522309755562d584115d285254b1966"
+      },
+      "sourceAddress": "0xda976134f8425dd13c3494acb540272318f6e162",
+      "destinationAddress": "0xed391e4f0522309755562d584115d285254b1966",
+      "amountInfo": {
+        "amount": "1287.78703",
+        "requestedAmount": "1287.78703",
+        "netAmount": "1286.029999",
+        "amountUSD": "1287.79"
+      },
+      "feeInfo": {
+        "networkFee": "1.75703055",
+        "serviceFee": "0",
+        "gasPrice": "30.88"
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1781840025338,
+      "lastUpdated": 1781840048000,
+      "numOfConfirmations": 7,
+      "blockInfo": {
+        "blockHeight": "43634106",
+        "blockHash": "0x6080c74efee7e855a9b887936f3844e5833b9d86c542429e2670228ea8a89a95"
+      },
+      "customerRefId": "user_g7h8i9",
+      "client_type": "B2C"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1781537650000,
+    "data": {
+      "id": "21bce8a6-2ed8-4d40-b27c-fd89189e276b",
+      "externalTxId": "VP-7BF94FD6",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "a68a385af6aaefa12ac7e4f10a8d2cd30a6d400207023036df33f184d7746da0",
+      "operation": "TRANSFER",
+      "note": "withdrawal for user_g7h8i9",
+      "assetId": "USDT_TRON",
+      "assetType": "TRON_TRC20",
+      "source": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_b2c_g7h8i9",
+        "name": "user_g7h8i9",
+        "address": "TtZ2sWRbtANEqxGMBnJPVmdSx1HJ4ZsDS4"
+      },
+      "destination": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "TiJyyTHd5bri5cb8D9b15cH5CRoUfAtA5v"
+      },
+      "sourceAddress": "TtZ2sWRbtANEqxGMBnJPVmdSx1HJ4ZsDS4",
+      "destinationAddress": "TiJyyTHd5bri5cb8D9b15cH5CRoUfAtA5v",
+      "amountInfo": {
+        "amount": "639.399814",
+        "requestedAmount": "639.399814",
+        "netAmount": "637.966931",
+        "amountUSD": "639.4"
+      },
+      "feeInfo": {
+        "networkFee": "1.43288335",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "TRX",
+      "createdAt": 1781537624873,
+      "lastUpdated": 1781537650000,
+      "numOfConfirmations": 17,
+      "blockInfo": {
+        "blockHeight": "37158212",
+        "blockHash": "0x76eae3724dc7eac9d00379b2ce91c252c1092960f9bc58b5f61a4e4138cd1f34"
+      },
+      "customerRefId": "user_g7h8i9",
+      "client_type": "B2C"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1782419045000,
+    "data": {
+      "id": "cf54d617-e3c7-444c-8b2a-8a0306e4aa7a",
+      "externalTxId": "VP-58274F74",
+      "status": "FAILED",
+      "subStatus": "",
+      "txHash": null,
+      "operation": "TRANSFER",
+      "note": "withdrawal for user_a1b2c3",
+      "assetId": "USDT_TRON",
+      "assetType": "TRON_TRC20",
+      "source": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_b2c_a1b2c3",
+        "name": "user_a1b2c3",
+        "address": "T2fxdVuLTy4iZsABHXWpwPmWUfrCXtXsG1"
+      },
+      "destination": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "TC3iBcFgaykYCsxxfaYqyCwwC2afKWqbAZ"
+      },
+      "sourceAddress": "",
+      "destinationAddress": "",
+      "amountInfo": {
+        "amount": "326.09003",
+        "requestedAmount": "326.09003",
+        "netAmount": "323.672098",
+        "amountUSD": "326.09"
+      },
+      "feeInfo": {
+        "networkFee": "2.41793185",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "TRX",
+      "createdAt": 1782419012716,
+      "lastUpdated": 1782419045000,
+      "numOfConfirmations": 0,
+      "blockInfo": {
+        "blockHeight": "16494367",
+        "blockHash": null
+      },
+      "customerRefId": "user_a1b2c3",
+      "client_type": "B2C"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1780470174000,
+    "data": {
+      "id": "2ced0d09-3df2-479e-8bab-3bc7419a163b",
+      "externalTxId": "VP-301BCC11",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0x73b3a8a8e75e66ae62dcf06fd783f07ba7d5aca5aab17aaafc4605aae1e9259c",
+      "operation": "TRANSFER",
+      "note": "withdrawal for user_d4e5f6",
+      "assetId": "USDC_BASE",
+      "assetType": "ERC20",
+      "source": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_b2c_d4e5f6",
+        "name": "user_d4e5f6",
+        "address": "0xf042e807511f56d8b6722f4e1ed09c9a57aba686"
+      },
+      "destination": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0x77123e50c96c326827c88a49505d2763b436957c"
+      },
+      "sourceAddress": "0xf042e807511f56d8b6722f4e1ed09c9a57aba686",
+      "destinationAddress": "0x77123e50c96c326827c88a49505d2763b436957c",
+      "amountInfo": {
+        "amount": "1960.933569",
+        "requestedAmount": "1960.933569",
+        "netAmount": "1957.996585",
+        "amountUSD": "1960.93"
+      },
+      "feeInfo": {
+        "networkFee": "2.93698361",
+        "serviceFee": "0",
+        "gasPrice": "35.95"
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1780470120771,
+      "lastUpdated": 1780470174000,
+      "numOfConfirmations": 10,
+      "blockInfo": {
+        "blockHeight": "56591055",
+        "blockHash": "0x7da37fbf96b75e342b5232243f6b54a3a73549349744ba547e42abe80ae7c8d0"
+      },
+      "customerRefId": "user_d4e5f6",
+      "client_type": "B2C"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1782015570000,
+    "data": {
+      "id": "cf07f59e-79dd-4034-8a5a-8bac10f72464",
+      "externalTxId": "VP-ADC910B3",
+      "status": "FAILED",
+      "subStatus": "",
+      "txHash": null,
+      "operation": "TRANSFER",
+      "note": "withdrawal for user_a1b2c3",
+      "assetId": "USDC_ERC20",
+      "assetType": "ERC20",
+      "source": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_b2c_a1b2c3",
+        "name": "user_a1b2c3",
+        "address": "0x82ec4085ef91755b6fc9e984e4ebc28a4fe238bc"
+      },
+      "destination": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0x32fb9b8ddbad2bbc185bcf545efd2a8857dbd1af"
+      },
+      "sourceAddress": "",
+      "destinationAddress": "",
+      "amountInfo": {
+        "amount": "852.391023",
+        "requestedAmount": "852.391023",
+        "netAmount": "850.654418",
+        "amountUSD": "852.39"
+      },
+      "feeInfo": {
+        "networkFee": "1.73660489",
+        "serviceFee": "0",
+        "gasPrice": "38.46"
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1782015538882,
+      "lastUpdated": 1782015570000,
+      "numOfConfirmations": 0,
+      "blockInfo": {
+        "blockHeight": "17223962",
+        "blockHash": null
+      },
+      "customerRefId": "user_a1b2c3",
+      "client_type": "B2C"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1782204962000,
+    "data": {
+      "id": "35ae9774-21e1-4ea4-94a0-4f03f25cabf7",
+      "externalTxId": "VP-BCC2CFEE",
+      "status": "BROADCASTING",
+      "subStatus": "",
+      "txHash": null,
+      "operation": "TRANSFER",
+      "note": "withdrawal for user_p6q7r8",
+      "assetId": "USDT_ERC20",
+      "assetType": "ERC20",
+      "source": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_b2c_p6q7r8",
+        "name": "user_p6q7r8",
+        "address": "0xbd54abf78ee4439984e94e17bd0771c5af1edcf9"
+      },
+      "destination": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0x0a8d80db6a23962efae378efb7a54ab9b9274a17"
+      },
+      "sourceAddress": "",
+      "destinationAddress": "",
+      "amountInfo": {
+        "amount": "1565.116184",
+        "requestedAmount": "1565.116184",
+        "netAmount": "1562.746769",
+        "amountUSD": "1565.12"
+      },
+      "feeInfo": {
+        "networkFee": "2.36941523",
+        "serviceFee": "0",
+        "gasPrice": "49.77"
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1782204943435,
+      "lastUpdated": 1782204962000,
+      "numOfConfirmations": 0,
+      "blockInfo": {
+        "blockHeight": "34666468",
+        "blockHash": null
+      },
+      "customerRefId": "user_p6q7r8",
+      "client_type": "B2C"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1780529717000,
+    "data": {
+      "id": "f20cb45e-ecec-4336-af87-1482e732f1e9",
+      "externalTxId": "VP-189CD029",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0x39278c751781b8a6e008c2701912472c1bcded3fd38e8670ab9605c07fd4bedf",
+      "operation": "TRANSFER",
+      "note": "deposit for user_j0k1l2",
+      "assetId": "USDC_BASE",
+      "assetType": "ERC20",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0x2b00bc48644aa84d5dfe3bd3bff05ab190d7f789"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_b2c_j0k1l2",
+        "name": "user_j0k1l2",
+        "address": "0xda2749b7298ba4d98b22b3a31c97e7c7f8ae4cfe"
+      },
+      "sourceAddress": "0x2b00bc48644aa84d5dfe3bd3bff05ab190d7f789",
+      "destinationAddress": "0xda2749b7298ba4d98b22b3a31c97e7c7f8ae4cfe",
+      "amountInfo": {
+        "amount": "1473.562345",
+        "requestedAmount": "1473.562345",
+        "netAmount": "1472.024996",
+        "amountUSD": "1473.56"
+      },
+      "feeInfo": {
+        "networkFee": "1.53734939",
+        "serviceFee": "0",
+        "gasPrice": "20.8"
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1780529681841,
+      "lastUpdated": 1780529717000,
+      "numOfConfirmations": 18,
+      "blockInfo": {
+        "blockHeight": "39849251",
+        "blockHash": "0xde4a27af8f067eeb3a5d3ff3d9817e3cd72cfd8ef27262286f0b76ba7c7d27bb"
+      },
+      "customerRefId": "user_j0k1l2",
+      "client_type": "B2C"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1782500886000,
+    "data": {
+      "id": "cae3a373-e373-4a14-bb89-214cd7289e3b",
+      "externalTxId": "VP-6273F4E3",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0x52d66932e130ca24b9bc9c9d045022807b0147d842adbddcbda06451bee5cdb0",
+      "operation": "TRANSFER",
+      "note": "deposit for user_d4e5f6",
+      "assetId": "ETH",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0x2efa305525a0206e2c546462ee439acc0b64a922"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_b2c_d4e5f6",
+        "name": "user_d4e5f6",
+        "address": "0xd4934f0c580a250a230eac21b06ebcc9bc1b4564"
+      },
+      "sourceAddress": "0x2efa305525a0206e2c546462ee439acc0b64a922",
+      "destinationAddress": "0xd4934f0c580a250a230eac21b06ebcc9bc1b4564",
+      "amountInfo": {
+        "amount": "0.642333",
+        "requestedAmount": "0.642333",
+        "netAmount": "0.63819",
+        "amountUSD": "0.64"
+      },
+      "feeInfo": {
+        "networkFee": "0.00414307",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1782500855062,
+      "lastUpdated": 1782500886000,
+      "numOfConfirmations": 11,
+      "blockInfo": {
+        "blockHeight": "47574318",
+        "blockHash": "0x653e33b7cec7bd999a44758f17f61e5a0d0cf014984c51217dbaf75de6b50156"
+      },
+      "customerRefId": "user_d4e5f6",
+      "client_type": "B2C"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1781520136000,
+    "data": {
+      "id": "0110c20f-ea39-4ba7-bcd8-1ab437611bed",
+      "externalTxId": "VP-7FFF340B",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0xb647098676366cf3f0a0fcdf2c5535ca787d9a8075e8fb60ae29f86a3cbe1bc2",
+      "operation": "TRANSFER",
+      "note": "deposit for user_j0k1l2",
+      "assetId": "ETH",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0xa0b004f7b442301bcaaf8393300b20232959ff75"
+      },
+      "destination": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_b2c_j0k1l2",
+        "name": "user_j0k1l2",
+        "address": "0x8a1396d4b39335016b8619cffe897485f910a067"
+      },
+      "sourceAddress": "0xa0b004f7b442301bcaaf8393300b20232959ff75",
+      "destinationAddress": "0x8a1396d4b39335016b8619cffe897485f910a067",
+      "amountInfo": {
+        "amount": "4.431609",
+        "requestedAmount": "4.431609",
+        "netAmount": "4.425712",
+        "amountUSD": "4.43"
+      },
+      "feeInfo": {
+        "networkFee": "0.00589656",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "ETH",
+      "createdAt": 1781520088740,
+      "lastUpdated": 1781520136000,
+      "numOfConfirmations": 5,
+      "blockInfo": {
+        "blockHeight": "14457063",
+        "blockHash": "0x5cc3e49429d2e983a33d859492f7cd51d694eba43a6010f924b0231ebe800e0d"
+      },
+      "customerRefId": "user_j0k1l2",
+      "client_type": "B2C"
+    }
+  },
+  {
+    "type": "TRANSACTION_STATUS_UPDATED",
+    "tenantId": "vaultpay-workspace-id",
+    "timestamp": 1782425931000,
+    "data": {
+      "id": "af624add-13f3-452a-a093-7d35d246a0af",
+      "externalTxId": "VP-48ACAC2E",
+      "status": "COMPLETED",
+      "subStatus": "CONFIRMED",
+      "txHash": "0xbc71b3e85b3a3c959919e538f215972ab94c5910e7038c0ea237222c947dd50f",
+      "operation": "TRANSFER",
+      "note": "withdrawal for user_d4e5f6",
+      "assetId": "BTC",
+      "assetType": "BASE_ASSET",
+      "source": {
+        "type": "VAULT_ACCOUNT",
+        "id": "vault_b2c_d4e5f6",
+        "name": "user_d4e5f6",
+        "address": "0x8c3db8b346db014b0313b4dff5b73fac6804d40d"
+      },
+      "destination": {
+        "type": "EXTERNAL_WALLET",
+        "id": null,
+        "name": "External",
+        "address": "0x3a4364a3b95fab5a9c4ea1c65bfecd7f78e89b2c"
+      },
+      "sourceAddress": "0x8c3db8b346db014b0313b4dff5b73fac6804d40d",
+      "destinationAddress": "0x3a4364a3b95fab5a9c4ea1c65bfecd7f78e89b2c",
+      "amountInfo": {
+        "amount": "0.094183",
+        "requestedAmount": "0.094183",
+        "netAmount": "0.093948",
+        "amountUSD": "0.09"
+      },
+      "feeInfo": {
+        "networkFee": "0.00023479",
+        "serviceFee": "0",
+        "gasPrice": null
+      },
+      "feeCurrency": "BTC",
+      "createdAt": 1782425922252,
+      "lastUpdated": 1782425931000,
+      "numOfConfirmations": 20,
+      "blockInfo": {
+        "blockHeight": "55391224",
+        "blockHash": "0x335e2edea4b23f789fea8f1fdf03b41be85df559ffacd5a8a7dbd51a2a952d72"
+      },
+      "customerRefId": "user_d4e5f6",
+      "client_type": "B2C"
+    }
+  }
+]

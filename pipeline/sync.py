@@ -1,6 +1,6 @@
-from syncers.postgres import PostgresRepository
-from syncers.clickhouse import ClickHouseRepository
-from syncers.checkpoint import CheckpointRepository
+from elt.postgres import PostgresRepository
+from elt.clickhouse import ClickHouseRepository
+from elt.checkpoint import CheckpointRepository
 from sources import SOURCES
 
 
@@ -13,7 +13,7 @@ def sync_source(source):
 
     print(f"Syncing {source['name']}")
 
-    checkpoint = cp.get(source["name"])
+    checkpoint = cp.get_sync_checkpoint(source["name"])
 
     if not checkpoint:
         checkpoint = {
@@ -37,7 +37,7 @@ def main():
             rows=rows,
         )
         if rows:
-            cp.update(
+            cp.update_sync_checkpoint(
                 source_name=source["name"],
                 watermark_timestamp=rows[-1][source["timestamp_column"]],
                 watermark_key=rows[-1][source["id_column"]],

@@ -20,6 +20,11 @@ services:
     container_name: vaultpay-clickhouse
     restart: unless-stopped
 
+    environment:
+      CLICKHOUSE_DB: ${CLICKHOUSE_DB}
+      CLICKHOUSE_USER: ${CLICKHOUSE_USER}
+      CLICKHOUSE_PASSWORD: ${CLICKHOUSE_PASSWORD}
+
     ports:
       - "8123:8123"
       - "9000:9000"

@@ -1,3 +1,4 @@
+from os import read
 import uuid
 
 from clickhouse import client
@@ -40,3 +41,16 @@ class ClickHouseRepository:
             data=clean_data,
             column_names=columns,
         )
+
+    def read_query(
+        self,
+        sql_file_name,
+        params=None,
+    ):
+        with open(f"pipeline/sql/{sql_file_name}", "r") as f:
+            sql = f.read()
+
+        if params:
+            sql = sql.format(**params)
+
+        return client.query_df(sql)

@@ -144,7 +144,7 @@ CREATE TABLE IF NOT EXISTS base.fiat_transactions
     source_system       String, -- PG1 or PG2
     transaction_id      String, -- ref_id (PG1) or transaction_id (PG2)
     external_tx_id      Nullable(String), -- external_id (PG1) or merchant_ref (PG2)
-    pg_internal_ref     Nullable(String), -- pg1_internal_ref (PG1) or pg2_ref (PG2)
+    pg_internal_id     Nullable(String), -- pg1_internal_ref (PG1) or pg2_ref (PG2)
     client_id           Nullable(String), -- client_code (PG1) or customer_id (PG2)
     client_name         Nullable(String), -- client_name (PG1) or none (PG2)
     client_type         LowCardinality(Nullable(String)),

@@ -24,22 +24,12 @@ class PostgresRepository:
                 SELECT *
                 FROM {source["postgres_table"]}
                 WHERE
-                    (
                         {source["timestamp_column"]} > %s
-                    )
-                    OR
-                    (
-                        {source["timestamp_column"]} = %s
-                        
-                    )
                 ORDER BY
-                    {source["timestamp_column"]} ASC,
-                    {source["id_column"]} ASC
+                    {source["timestamp_column"]} ASC
                 """,
                 (
                     query_time,
-                    query_time,
-                    # watermark_key, AND {source["id_column"]} > %s -- make sure id is not null
                 ),
             )
 

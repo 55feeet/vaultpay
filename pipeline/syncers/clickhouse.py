@@ -29,14 +29,12 @@ class ClickHouseRepository:
 
             data.append(values)
 
+        # safe conversion of dicts to JSON strings for ClickHouse insertion
         clean_data = [
             [json.dumps(val) if isinstance(val, dict) else val for val in row]
             for row in data
         ]
-        clean_data = [
-            [str(val) if isinstance(val, uuid.UUID) else val for val in row]
-            for row in clean_data
-        ]
+
         client.insert(
             table=source["clickhouse_table"],
             data=clean_data,

@@ -12,6 +12,13 @@ services:
     ports:
       - "5432:5432"
 
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
     volumes:
       - postgres_data:/var/lib/postgresql/data
 
@@ -29,6 +36,12 @@ services:
       - "8123:8123"
       - "9000:9000"
 
+    healthcheck:
+      test: ["CMD", "wget", "--spider", "-q", "http://localhost:8123/ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    
     volumes:
       - clickhouse_data:/var/lib/clickhouse
 
@@ -42,6 +55,35 @@ services:
 
     depends_on:
       - clickhouse
+
+  pipeline:
+    build:
+      context: ./pipeline
+    container_name: vaultpay-pipeline
+
+    depends_on:
+      postgres:
+        condition: service_healthy
+      clickhouse:
+        condition: service_healthy
+
+    environment:
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: 5432
+      POSTGRES_DB: vaultpay
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+
+      CLICKHOUSE_HOST: clickhouse
+      CLICKHOUSE_PORT: 8123
+      CLICKHOUSE_USER: default
+      CLICKHOUSE_PASSWORD: default
+      CLICKHOUSE_DATABASE: default
+
+    volumes:
+      - ./pipeline/checkpoints:/app/checkpoints
+
+    restart: unless-stopped
 
 volumes:
   postgres_data:

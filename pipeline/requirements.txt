@@ -1,0 +1,4 @@
+psycopg[binary]
+pytz
+clickhouse-connect
+pandas

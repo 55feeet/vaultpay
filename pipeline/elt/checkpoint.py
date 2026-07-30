@@ -4,7 +4,7 @@ from clickhouse import client
 class CheckpointRepository:
 
     def get_sync_checkpoint(self, source_name):
-        with open("pipeline/checkpoints/sync_watermarks.json", encoding="utf-8") as f:
+        with open("checkpoints/sync_watermarks.json", encoding="utf-8") as f:
             records = json.load(f)
 
         checkpoint = records.get(source_name)
@@ -19,7 +19,7 @@ class CheckpointRepository:
         rows_synced,
     ):
 
-        with open("pipeline/checkpoints/sync_watermarks.json", encoding="utf-8") as f:
+        with open("checkpoints/sync_watermarks.json", encoding="utf-8") as f:
             records = json.load(f)
 
         records[source_name] = {
@@ -27,7 +27,7 @@ class CheckpointRepository:
             "key": watermark_key
         }
 
-        with open("pipeline/checkpoints/sync_watermarks.json", "w", encoding="utf-8") as f:
+        with open("checkpoints/sync_watermarks.json", "w", encoding="utf-8") as f:
             json.dump(records, f, indent=4, default=str)
 
         print(
@@ -38,7 +38,7 @@ class CheckpointRepository:
         )
 
     def get_transform_checkpoint(self, source_name):
-        with open("pipeline/checkpoints/transform_watermarks.json", encoding="utf-8") as f:
+        with open("checkpoints/transform_watermarks.json", encoding="utf-8") as f:
             records = json.load(f)
 
         checkpoint = records.get(source_name)
@@ -52,7 +52,7 @@ class CheckpointRepository:
         watermark_key,
         rows_transformed,
     ):
-        with open("pipeline/checkpoints/transform_watermarks.json", encoding="utf-8") as f:
+        with open("checkpoints/transform_watermarks.json", encoding="utf-8") as f:
             records = json.load(f)
 
         records[source_name] = {
@@ -60,7 +60,7 @@ class CheckpointRepository:
             "key": watermark_key
         }
 
-        with open("pipeline/checkpoints/transform_watermarks.json", "w", encoding="utf-8") as f:
+        with open("checkpoints/transform_watermarks.json", "w", encoding="utf-8") as f:
             json.dump(records, f, indent=4, default=str)
 
         print(

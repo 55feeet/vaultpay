@@ -47,7 +47,7 @@ class ClickHouseRepository:
         sql_file_name,
         params=None,
     ):
-        with open(f"pipeline/sql/{sql_file_name}", "r") as f:
+        with open(f"sql/{sql_file_name}", "r") as f:
             sql = f.read()
 
         if params:

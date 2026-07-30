@@ -1,2 +1,22 @@
 {
+    "pg1_transactions": {
+        "timestamp": "2026-07-30 13:42:15+00:00",
+        "key": "TXN-PG1-20260730-005"
+    },
+    "pg2_transactions": {
+        "timestamp": "2026-07-30 14:02:40+00:00",
+        "key": "3076258b-9b06-4c40-8712-69b8fea192da"
+    },
+    "qris_payments": {
+        "timestamp": "2026-06-30 09:33:57+00:00",
+        "key": "744a5d4f-4aed-45e4-a79f-f359acb83ed3"
+    },
+    "swap_events": {
+        "timestamp": "2026-06-30 23:24:22+00:00",
+        "key": "4d491fa1-5088-4ba4-ae78-5283364d46bd"
+    },
+    "custody_transactions": {
+        "timestamp": "2026-06-30 20:36:44+00:00",
+        "key": "46618f44-befb-4fa5-a3a0-868286277c44"
+    }
 }
